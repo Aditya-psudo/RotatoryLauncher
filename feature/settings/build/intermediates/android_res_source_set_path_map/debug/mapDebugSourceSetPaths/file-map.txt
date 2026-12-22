@@ -1,9 +1,0 @@
-com.rotarylauncher.feature.settings-pngs-0 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/build/generated/res/pngs/debug
-com.rotarylauncher.feature.settings-updated_navigation_xml-1 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/build/generated/updated_navigation_xml/debug
-com.rotarylauncher.feature.settings-mergeDebugResources-2 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
-com.rotarylauncher.feature.settings-mergeDebugResources-3 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
-com.rotarylauncher.feature.settings-debug-4 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/build/intermediates/merged_res/debug/mergeDebugResources
-com.rotarylauncher.feature.settings-debug-5 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/build/intermediates/packaged_res/debug/packageDebugResources
-com.rotarylauncher.feature.settings-debug-6 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/src/debug/res
-com.rotarylauncher.feature.settings-main-7 /Users/adityasingh/Downloads/RotaryLauncher/feature/settings/src/main/res
-gradleHome-0 /Users/adityasingh/.gradle

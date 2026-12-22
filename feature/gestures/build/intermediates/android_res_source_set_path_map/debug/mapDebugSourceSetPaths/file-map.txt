@@ -1,9 +1,0 @@
-com.rotarylauncher.feature.gestures-pngs-0 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/build/generated/res/pngs/debug
-com.rotarylauncher.feature.gestures-updated_navigation_xml-1 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/build/generated/updated_navigation_xml/debug
-com.rotarylauncher.feature.gestures-mergeDebugResources-2 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
-com.rotarylauncher.feature.gestures-mergeDebugResources-3 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
-com.rotarylauncher.feature.gestures-debug-4 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/build/intermediates/merged_res/debug/mergeDebugResources
-com.rotarylauncher.feature.gestures-debug-5 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/build/intermediates/packaged_res/debug/packageDebugResources
-com.rotarylauncher.feature.gestures-debug-6 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/src/debug/res
-com.rotarylauncher.feature.gestures-main-7 /Users/adityasingh/Downloads/RotaryLauncher/feature/gestures/src/main/res
-gradleHome-0 /Users/adityasingh/.gradle

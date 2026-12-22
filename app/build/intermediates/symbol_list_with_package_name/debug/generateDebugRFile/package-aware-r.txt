@@ -1,8 +1,0 @@
-com.rotarylauncher
-string accessibility_service_description
-string app_name
-string settings_title
-style Theme_RotaryLauncher
-xml backup_rules
-xml data_extraction_rules
-xml rotary_accessibility_service

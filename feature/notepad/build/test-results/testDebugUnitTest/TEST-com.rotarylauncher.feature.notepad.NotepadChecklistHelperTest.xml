@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.rotarylauncher.feature.notepad.NotepadChecklistHelperTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-13T08:58:59.301Z" hostname="Adityas-MacBook-Air-2.local" time="0.067">
-  <properties/>
-  <testcase name="extractChecklistLines parses checked and unchecked items and toggles cleanly" classname="com.rotarylauncher.feature.notepad.NotepadChecklistHelperTest" time="0.043"/>
-  <testcase name="interactive lines and add remove work on plain and empty notes" classname="com.rotarylauncher.feature.notepad.NotepadChecklistHelperTest" time="0.011"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

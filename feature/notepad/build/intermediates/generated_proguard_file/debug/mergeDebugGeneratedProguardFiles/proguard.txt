@@ -1,2 +1,0 @@
--keep,allowobfuscation,allowshrinking class com.rotarylauncher.feature.notepad.NotepadViewModel
--keep,allowobfuscation,allowshrinking class com.rotarylauncher.feature.notepad.NotepadViewModel
