@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="rotary_launcher.db" />
+    <include domain="file" path="datastore/launcher_settings.pb" />
+    <include domain="file" path="datastore/gesture_bindings.pb" />
+</full-backup-content>

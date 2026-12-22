@@ -1,0 +1,926 @@
+12-13 11:50:37.721  2164  2469 I TestRunner: started: allRingAndRevealCombinationsWorkAndRevealSlotsDoNotOverlap(com.rotarylauncher.DialRingAndRevealTest)
+12-13 11:50:37.724  2751  2751 W BatterySettingsContentProvider: create content provider from null
+12-13 11:50:37.741  2004  2004 D MultiSimSettingController: isReadyToReevaluate: subInfoInitialized=false, carrierConfigsLoaded=true, satelliteEnabledOrBeingEnabled=false
+12-13 11:50:37.742  2004  2004 I CallNotifier: onSubscriptionsChanged
+12-13 11:50:37.743  2004  2004 I Telephony: TelecomAccountRegistry: onSubscriptionsChanged - update accounts
+12-13 11:50:37.743  2164  2469 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@7d2b429]
+12-13 11:50:37.754  2797  2894 D nativeloader: Load /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk!/lib/arm64-v8a/libnative_crash_handler_jni.so using class loader ns product-clns-10 (caller=/product/priv-app/PrebuiltBugle/PrebuiltBugle.apk!classes3.dex): ok
+12-13 11:50:37.760  1977  2720 I HeterodyneSyncer: Removed 0 invalid users
+12-13 11:50:37.771  2004  2004 D CarrierSvcBindHelper: onPackageModified: com.android.stk
+12-13 11:50:37.772  2004  2004 D CarrierSvcBindHelper: No carrier app for: 0
+12-13 11:50:37.778  2164  2469 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-13 11:50:37.782   964  1963 D nativeloader: Load libandroid_net_connectivity_com_android_net_module_util_jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+12-13 11:50:37.787  1003  1003 D RecentsView: onTaskRemoved: 20, not handling task stack changes
+12-13 11:50:37.787  1003  1003 D RecentsView: onTaskRemoved: 20, not handling task stack changes
+12-13 11:50:37.794  2864  2864 D CompatChangeReporter: Compat change id reported: 458413887; UID 10216; state: ENABLED
+12-13 11:50:37.795  2864  2864 D PhotopickerDeviceConfigReceiver: onReceive: will evaluate Photopicker components with new DeviceConfig.
+12-13 11:50:37.808   596   931 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@5abb442a does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-13 11:50:37.816   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:37.816   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:37.889  2751  2751 W PrimesLoggerHolder: Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+12-13 11:50:37.891  1003  1003 D RecentsView: onTaskDisplayChanged: 23, new displayId = 0
+12-13 11:50:37.927   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:37.928   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:37.987  2004  2004 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-13 11:50:38.062   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.062   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.132  2729  2729 W id.apps.restore: Method void jot.c(android.app.Activity) failed lock verification and will run slower.
+12-13 11:50:38.132  2729  2729 W id.apps.restore: Common causes for lock verification issues are non-optimized dex code
+12-13 11:50:38.132  2729  2729 W id.apps.restore: and incorrect proguard optimizations.
+12-13 11:50:38.143  2794  2794 W ding:background: Failed to find entry 'classes.dex': Entry not found
+12-13 11:50:38.149   870   875 W ndroid.systemui: Suspending all threads took: 1.282s
+12-13 11:50:38.178  2794  2794 W ding:background: Failed to find entry 'classes.dex': Entry not found
+12-13 11:50:38.179  2794  2794 W ding:background: Failed to find entry 'classes.dex': Entry not found
+12-13 11:50:38.188  2751  2751 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-13 11:50:38.194  2794  2794 W ding:background: Failed to find entry 'classes.dex': Entry not found
+12-13 11:50:38.200  2794  2794 W ding:background: Failed to find entry 'classes.dex': Entry not found
+12-13 11:50:38.202  2794  2794 W ding:background: Failed to find entry 'classes.dex': Entry not found
+12-13 11:50:38.203  2794  2794 D nativeloader: Configuring clns-9 for other apk /data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/base.apk:/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/split_config.arm64_v8a.apk:/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/split_config.en.apk:/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/split_phonesky_data_loader.apk:/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/split_phonesky_data_loader.config.arm64_v8a.apk:/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/split_phonesky_webrtc_native_lib.apk:/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/split_phonesky_webrtc_native_lib.config.arm64_v8a.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/lib/arm64:/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.and
+12-13 11:50:38.211   596  1464 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-13 11:50:38.211   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.212   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.259  2746  2782 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 21, took 1457ms. Data bytes: 340 Reply bytes: 668 Flags: 18
+12-13 11:50:38.263  2794  2794 V GraphicsEnvironment: Currently set values for:
+12-13 11:50:38.263  2794  2794 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-13 11:50:38.264  2794  2794 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-13 11:50:38.264  2794  2794 V GraphicsEnvironment: com.android.vending is not listed in per-application setting
+12-13 11:50:38.264  2794  2794 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-13 11:50:38.288  2794  2794 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-13 11:50:38.290  2004  2589 D ImsResolver: maybeAddedImsService, packageName: com.android.stk
+12-13 11:50:38.291  2004  2589 V ImsResolver: searchForImsServices: package=com.android.stk, users=[UserHandle{0}]
+12-13 11:50:38.292  2004  2589 V ImsResolver: searchForImsServices: package=com.android.stk, users=[UserHandle{0}]
+12-13 11:50:38.302   870   974 I Choreographer: Skipped 79 frames!  The application may be doing too much work on its main thread.
+12-13 11:50:38.308  2295  2554 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 1, took 1101ms. Data bytes: 396 Reply bytes: 80 Flags: 18
+12-13 11:50:38.309   870  1752 W libbinder.Binder: Binder transaction to com.android.internal.statusbar.IStatusBar, function: UNKNOWN_FUNCTION_NAME, code: 37, took 1210ms. Data bytes: 104 Reply bytes: 0 Flags: 17
+12-13 11:50:38.319  2295  2548 I FontLog : (REDACTED) Fetch %s end status %s
+12-13 11:50:38.319  2295  2548 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 1, took 14455ms. Data bytes: 748 Reply bytes: 236 Flags: 18
+12-13 11:50:38.323  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@6f3f09d in: PRE_ON_CREATE
+12-13 11:50:38.325  2164  2164 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-13 11:50:38.349  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@6f3f09d in: CREATED
+12-13 11:50:38.349  2164  2164 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@6f3f09d
+12-13 11:50:38.350  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@6f3f09d in: STARTED
+12-13 11:50:38.350  2164  2164 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@6f3f09d
+12-13 11:50:38.351  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@6f3f09d in: RESUMED
+12-13 11:50:38.351  2164  2164 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@6f3f09d
+12-13 11:50:38.369  2164  2195 I .rotarylauncher: CollectorTransition concurrent mark compact GC freed 1804KB AllocSpace bytes, 4(72KB) LOS objects, 49% free, 5035KB/10070KB, paused 155us,2.192ms total 1.948s
+12-13 11:50:38.370  2794  2794 D CompatChangeReporter: Compat change id reported: 407952621; UID 10157; state: ENABLED
+12-13 11:50:38.370  2794  2794 D CompatChangeReporter: Compat change id reported: 419020719; UID 10157; state: ENABLED
+12-13 11:50:38.374   870  1827 W libbinder.Binder: Binder transaction to com.android.wm.shell.common.pip.IPip, function: UNKNOWN_FUNCTION_NAME, code: 5, took 1169ms. Data bytes: 120 Reply bytes: 0 Flags: 17
+12-13 11:50:38.376  2004  2004 D SatelliteController: packageStateChanged: package:com.android.stk defaultSmsPackageName: com.google.android.apps.messaging satelliteGatewayServicePackageName: 
+12-13 11:50:38.388   596  1032 W InputChannel-JNI: Channel already disposed.
+12-13 11:50:38.391   870  1826 W libbinder.Binder: Binder transaction to com.android.systemui.shared.recents.ISystemUiProxy, function: UNKNOWN_FUNCTION_NAME, code: 46, took 1186ms. Data bytes: 124 Reply bytes: 0 Flags: 17
+12-13 11:50:38.396  2295  2566 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-13 11:50:38.454   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.454   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.489   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:38.492  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:38.493  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:38.493  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:38.522  2295  2566 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-13 11:50:38.542   870  1826 I HWUI    : Davey! duration=1721ms; Flags=0, FrameTimelineVsyncId=22205, IntendedVsync=230369152464, Vsync=230669152452, InputEventId=0, HandleInputStart=230673915066, AnimationStart=230673916150, PerformTraversalsStart=230674075108, DrawStart=230674108316, FrameDeadline=230819152446, FrameStartTime=230673644650, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=230669152452, SyncQueued=230674185025, SyncStart=230796573983, IssueDrawCommandsStart=230796648275, SwapBuffers=232064518025, FrameCompleted=232212579942, DequeueBufferDuration=3583, QueueBufferDuration=145418958, GpuCompleted=232212497817, SwapBuffersCompleted=232212579942, DisplayPresentTime=0, CommandSubmissionCompleted=232064518025, 
+12-13 11:50:38.553   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.553   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.602  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:38.602   870   920 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-13 11:50:38.609   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:38.610   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={10199} in 122ms
+12-13 11:50:38.611  2164  2164 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@46320d3
+12-13 11:50:38.611   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:38.612   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:38.612   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={20199} in 0ms
+12-13 11:50:38.612  2164  2164 D VRI[ComponentActivity]: WindowInsets changed: 1080x2400 navigationBars:[0,0,0,63] mandatorySystemGestures:[0,0,0,84] 
+12-13 11:50:38.618  2004  2602 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-13 11:50:38.632  2797  2797 I essc    : SslGuard completed installation.
+12-13 11:50:38.669  2295  2565 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 1, took 1416ms. Data bytes: 396 Reply bytes: 80 Flags: 18
+12-13 11:50:38.692  2164  2164 I Surface : Creating surface for consumer unnamed-2164-2 with slotExpansion=1 for 64 slots
+12-13 11:50:38.693  2164  2164 I Surface : Creating surface for consumer VRI[ComponentActivity]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-13 11:50:38.711   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.711   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.795  2864  2864 D PhotopickerDeviceConfigReceiver: Setting true state for com.android.photopicker.MainActivity
+12-13 11:50:38.797  2864  2864 D PhotopickerDeviceConfigReceiver: Setting true state for com.android.photopicker.PhotopickerGetContentActivity
+12-13 11:50:38.798  2864  2864 D PhotopickerDeviceConfigReceiver: Setting true state for com.android.photopicker.PhotopickerUserSelectActivity
+12-13 11:50:38.835  2165  2387 W BugleRcsEngine: Unable to send provisioning snapshots log [CONTEXT thread_id=50 ]
+12-13 11:50:38.835  2794  2794 D CompatChangeReporter: Compat change id reported: 418924588; UID 10157; state: ENABLED
+12-13 11:50:38.894  2751  2774 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 21, took 1095ms. Data bytes: 688 Reply bytes: 48 Flags: 18
+12-13 11:50:38.896  1129  2409 D PowerUsageFeatureProviderGoogleImpl: mBatteryUsageStatsMaxAgeMsForUi: Optional[0]
+12-13 11:50:38.898  1129  2409 D PowerUsageFeatureProviderGoogleImpl: mBatteryUsageStatsMaxAgeMsForSnapshot: Optional[0]
+12-13 11:50:38.899   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.899   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.911   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.911   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:38.920  2004  2602 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-13 11:50:38.920  2004  2602 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-13 11:50:38.939  2004  2602 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-13 11:50:38.968  2794  2794 I Finsky:background: [2] Process created at version: 54.4.11-34 [0] [PR] 1025789771
+12-13 11:50:39.014   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.014   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.033   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.033   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.035   870   870 D BatteryInfoBroadcast: mWidgetEnableObserver: false
+12-13 11:50:39.038  2797  2818 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 21, took 1614ms. Data bytes: 652 Reply bytes: 160 Flags: 18
+12-13 11:50:39.047  2295  2745 W libbinder.Binder: Binder transaction to com.google.android.gms.clearcut.internal.IClearcutLoggerService, function: UNKNOWN_FUNCTION_NAME, code: 1, took 1774ms. Data bytes: 1304 Reply bytes: 0 Flags: 17
+12-13 11:50:39.049  2004  2400 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-13 11:50:39.049  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: -1
+12-13 11:50:39.049  2004  2400 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-13 11:50:39.049  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-13 11:50:39.049  2004  2400 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:39.049  2004  2400 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:39.049  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-13 11:50:39.090  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-13 11:50:39.090  2004  2400 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:39.090  2004  2400 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:39.090  2004  2400 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-13 11:50:39.093  2004  2004 D NtnCapabilityResolver: Registered PLMN is empty, skip NTN capability resolution
+12-13 11:50:39.093  2004  2004 D NtnCapabilityResolver: Registered PLMN is empty, skip NTN capability resolution
+12-13 11:50:39.093  2004  2004 D SatelliteController: registerForSatelliteModemStateChanged: add Listeners for ModemState
+12-13 11:50:39.093  2004  2004 E SatelliteController: registerForSatelliteModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:39.093  2004  2004 E SatelliteController: unregisterForModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:39.093  2004  2004 D SatelliteController: unregisterForModemStateChanged: remove Listeners for ModemState
+12-13 11:50:39.115   596   764 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-13 11:50:39.148   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.148   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.198   870  1818 I HWUI    : Davey! duration=2007ms; Flags=0, FrameTimelineVsyncId=22220, IntendedVsync=230685830220, Vsync=232002496834, InputEventId=0, HandleInputStart=232009021400, AnimationStart=232009022692, PerformTraversalsStart=232012095567, DrawStart=232012123900, FrameDeadline=232235819056, FrameStartTime=232007960650, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=232002496834, SyncQueued=232012201984, SyncStart=232212606275, IssueDrawCommandsStart=232212646442, SwapBuffers=232768791734, FrameCompleted=232894168526, DequeueBufferDuration=2250, QueueBufferDuration=269125, GpuCompleted=232894168526, SwapBuffersCompleted=232797787109, DisplayPresentTime=0, CommandSubmissionCompleted=232768791734, 
+12-13 11:50:39.202  1977  1981 W android.vending: Suspending all threads took: 308.193ms
+12-13 11:50:39.205  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: -1
+12-13 11:50:39.205  2004  2400 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-13 11:50:39.205  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-13 11:50:39.205  2004  2400 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:39.205  2004  2400 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:39.205  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-13 11:50:39.205  2004  2400 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-13 11:50:39.205  2004  2400 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:39.205  2004  2400 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:39.205  2004  2400 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-13 11:50:39.226  2165  2676 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-13 11:50:39.240   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.240   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.252  2004  2004 D SatelliteController: registerForSatelliteModemStateChanged: add Listeners for ModemState
+12-13 11:50:39.252  2004  2004 E SatelliteController: registerForSatelliteModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:39.252  2004  2004 E SatelliteController: unregisterForModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:39.252  2004  2004 D SatelliteController: unregisterForModemStateChanged: remove Listeners for ModemState
+12-13 11:50:39.252  2004  2004 D SatelliteController: isUsingNonTerrestrialNetworkViaCarrier: phone is null for subId=-1
+12-13 11:50:39.279   596   916 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-13 11:50:39.281   596  2159 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-13 11:50:39.290   596   615 I ActivityTaskManager: Displayed com.rotarylauncher/androidx.activity.ComponentActivity for user 0: +1s147ms
+12-13 11:50:39.299  2165  2676 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[6d8d9ce8-5e97]>Handler" thread_id=66 ]
+12-13 11:50:39.344  2004  2641 E PhoneInterfaceManager: getCarrierPrivilegeStatusForUid: Invalid subId
+12-13 11:50:39.364  2295  2295 I GeoTZService: (REDACTED) Removing geofences. Reason: %s
+12-13 11:50:39.378  2165  2571 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+12-13 11:50:39.382   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:39.392  2729  2729 I khk     : SslGuard completed installation.
+12-13 11:50:39.395   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:39.395   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={10229} in 14ms
+12-13 11:50:39.426   596  1475 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:39.431  2004  2400 E SatelliteController: registerForSatelliteCommunicationAccessStateChanged: SatelliteManager is null
+12-13 11:50:39.431  2004  2400 D SatelliteController: isCarrierRoamingNtnEligible: satellite access is not allowed
+12-13 11:50:39.431  2004  2400 D SatelliteController: evaluateCarrierRoamingNtnEligibilityChange: isCarrierRoamingNtnEligible=false
+12-13 11:50:39.431  2004  2400 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-13 11:50:39.431  2004  2400 D SatelliteController: notifyNtnEligibility: phoneId=0 currentNtnEligibility=false
+12-13 11:50:39.431  2004  2400 D SatelliteController: isUsingNonTerrestrialNetworkViaCarrier: phone is null for subId=-1
+12-13 11:50:39.433  2295  2295 I ChimeraSrvcProxy: com.google.android.gms.location.gnssassistance.GnssAssistanceService returning NullBinder for action android.location.provider.action.GNSS_ASSISTANCE_PROVIDER
+12-13 11:50:39.439  2794  2794 I Finsky:background: [2] [BGP] Initializing early flags...
+12-13 11:50:39.443   596  1475 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:39.443   596  1475 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:39.443   596  1475 V SafetyCenterRefreshTrac: Refresh with id: cb4bc575-d8b3-4c74-9f50-ae6c90e447fd_0 completed for source id: GoogleSecurityUpdates, user id: 0, duration: PT3M27.552S, successful: true, data changed: true, tracking: true, now 3 tracked sources in flight
+12-13 11:50:39.463  2759  2933 D nativeloader: Load /product/priv-app/Velvet/Velvet.apk!/lib/arm64-v8a/libnative_crash_handler_jni.so using class loader ns product-clns-9 (caller=/product/priv-app/Velvet/Velvet.apk!classes2.dex): ok
+12-13 11:50:39.464  1977  1977 W JobService: onNetworkChanged() not implemented in com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain. Must override in a subclass.
+12-13 11:50:39.467  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.key.retrieval.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-13 11:50:39.467  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.key.retrieval.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-13 11:50:39.482  2794  2794 I Finsky:background: [2] [BGP] Initializing Gservices...
+12-13 11:50:39.483  2794  2794 I Finsky:background: [2] [BGP] Initializing flags...
+12-13 11:50:39.522  1977  2350 I AdvertisingIdClient: shouldSendLog -1
+12-13 11:50:39.531  2004  2004 D ServiceStateProvider: subId=-1
+12-13 11:50:39.554  2165  2676 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-13 11:50:39.555  2165  2676 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[6d8d9ce8-5e97]>Handler" thread_id=66 ]
+12-13 11:50:39.556  2004  2722 E PhoneInterfaceManager: getCarrierPrivilegeStatusForUid: Invalid subId
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: failed to register observer for remaining time
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: java.lang.SecurityException: Failed to find provider com.google.android.apps.turbo.estimated_time_remaining for user 0; expected to find a valid ContentProvider for this authority
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3392)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Parcel.createException(Parcel.java:3376)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Parcel.readException(Parcel.java:3359)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Parcel.readException(Parcel.java:3301)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.content.IContentService$Stub$Proxy.registerContentObserver(IContentService.java:1039)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.content.ContentResolver.registerContentObserver(ContentResolver.java:2818)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at com.google.android.systemui.power.BatteryInfoBroadcast.registerObserver(go/retraceme 41f971b68a6880f5ce5d48b69e3bd08ba9cfb3d429dab0e9b83ff4024d4b7a7f:8)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at com.google.android.systemui.power.BatteryInfoBroadcast.<init>(go/retraceme 41f971b68a6880f5ce5d48b69e3bd08ba9cfb3d429dab0e9b83ff4024d4b7a7f:161)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at com.google.android.systemui.power.PowerNotificationWarningsGoogleImpl$$ExternalSyntheticLambda0.run(go/retraceme 41f971b68a6880f5ce5d48b69e3bd08ba9cfb3d429dab0e9b83ff4024d4b7a7f:349)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Handler.handleCallback(Handler.java:1095)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Looper.loop(Looper.java:397)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at java.lang.reflect.Method.invoke(Native Method)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: Caused by: android.os.RemoteException: Remote stack trace:
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at com.android.server.wm.Session$$ExternalSyntheticBUOutline1.m(R8$$SyntheticClass:0)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at com.android.server.content.ContentService.registerContentObserver(ContentService.java:383)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.content.IContentService$Stub.onTransact(IContentService.java:493)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Binder.execTransactInternal(Binder.java:1369)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 	at android.os.Binder.execTransact(Binder.java:1323)
+12-13 11:50:39.609   870   870 E BatteryInfoBroadcast: 
+12-13 11:50:39.612   870  1827 I ndroid.systemui: IncrementDisableThreadFlip blocked for 49.122ms
+12-13 11:50:39.620  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-13 11:50:39.620  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-13 11:50:39.626   870  1186 I ndroid.systemui: IncrementDisableThreadFlip blocked for 61.064ms
+12-13 11:50:39.632   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.632   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:39.856  2165  2676 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-13 11:50:39.857  2165  2676 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[6d8d9ce8-5e97]>Handler" thread_id=66 ]
+12-13 11:50:40.189   870   880 W libbinder.Binder: Binder transaction to com.android.internal.statusbar.IStatusBar, function: UNKNOWN_FUNCTION_NAME, code: 37, took 1140ms. Data bytes: 104 Reply bytes: 0 Flags: 17
+12-13 11:50:40.199  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-13 11:50:40.199  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-13 11:50:40.199  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.credential.manager.service.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-13 11:50:40.199  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.credential.manager.service.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-13 11:50:40.253   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:40.305   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:40.312  2797  2797 I Bugle   : BugleApplicationBase: Bugle version: messages.android_20260306_02_rc09.phone_dynamic , Bugle version code: 302567063
+12-13 11:50:40.319  2004  2722 E PhoneInterfaceManager: getCarrierPrivilegeStatusForUid: Invalid subId
+12-13 11:50:40.518  2820  2820 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-13 11:50:40.525   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:40.561   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:40.583  2820  2820 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-13 11:50:40.585   596  2159 W libbinder.Binder: Binder transaction to android.app.INotificationManager, function: UNKNOWN_FUNCTION_NAME, code: 151, took 1198ms. Data bytes: 132 Reply bytes: 19440 Flags: 18
+12-13 11:50:40.607   596  1466 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:40.632   596   931 W libbinder.Binder: Binder transaction to android.view.IWindowManager, function: UNKNOWN_FUNCTION_NAME, code: 110, took 1742ms. Data bytes: 76 Reply bytes: 4 Flags: 18
+12-13 11:50:40.660   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:40.691   596  1466 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:40.692   596  1466 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:40.692   596  1466 V SafetyCenterRefreshTrac: Refresh with id: cb4bc575-d8b3-4c74-9f50-ae6c90e447fd_0 completed for source id: GoogleAutoLock, user id: 0, duration: PT3M28.801S, successful: true, data changed: true, tracking: true, now 2 tracked sources in flight
+12-13 11:50:40.726  2295  2567 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 3975ms. Data bytes: 824 Reply bytes: 4 Flags: 18
+12-13 11:50:40.736  2820  2820 D ViewRootImpl: Skipping stats log for color mode
+12-13 11:50:40.751  2165  2676 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-13 11:50:40.752  2165  2676 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[6d8d9ce8-5e97]>Handler" thread_id=66 ]
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: <DWB> Unable to un-register Auto DND discovery fence
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: FenceOperationException(errorCode=TIMEOUT_ERROR, gmsCoreApiException=null, gmsCoreApiAvailabilityException=null, cause=sit: Timed out: ogh@a0d70bc[status=PENDING, info=[nsv@d7a7845]])
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at itg.bT(PG:829)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at uus.v(PG:11)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at vbd.run(PG:99)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at qbz.run(PG:347)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at ocy.run(PG:7)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at sdj.run(PG:44)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at awf.run(PG:275)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at java.lang.Thread.run(Thread.java:1572)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: 	at oeo.run(PG:61)
+12-13 11:50:40.755  1832  2119 W AutoDndDiscoveryManager: Caused by: sit: Timed out: ogh@a0d70bc[status=PENDING, info=[nsv@d7a7845]]
+12-13 11:50:40.756  2797  2924 I stetho  : Listening on @stetho_com.google.android.apps.messaging_devtools_remote
+12-13 11:50:40.756  2004  2826 E PhoneInterfaceManager: getCarrierPrivilegeStatusForUid: Invalid subId
+12-13 11:50:40.777  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.safetynet.service.START xflg=0x4 pkg=com.google.android.gms }
+12-13 11:50:40.777  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.safetynet.service.START xflg=0x4 pkg=com.google.android.gms }
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: <DWB> Unable to un-register Auto DND discovery fence
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: FenceOperationException(errorCode=TIMEOUT_ERROR, gmsCoreApiException=null, gmsCoreApiAvailabilityException=null, cause=sit: Timed out: ogh@21a2a43[status=PENDING, info=[nsv@d698c0]])
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at itg.bT(PG:829)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at uus.v(PG:11)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at vbd.run(PG:99)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at qbz.run(PG:347)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at ocy.run(PG:7)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at sdj.run(PG:44)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at awf.run(PG:275)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at java.lang.Thread.run(Thread.java:1572)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: 	at oeo.run(PG:61)
+12-13 11:50:40.785  1832  2058 W AutoDndDiscoveryManager: Caused by: sit: Timed out: ogh@21a2a43[status=PENDING, info=[nsv@d698c0]]
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: <DWB> Unsubscribe from fence failed with error TIMEOUT_ERROR
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: FenceOperationException(errorCode=TIMEOUT_ERROR, gmsCoreApiException=null, gmsCoreApiAvailabilityException=null, cause=sit: Timed out: ogh@269b9f9[status=PENDING, info=[nsv@d443d3e]])
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at itg.bT(PG:829)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at uus.v(PG:11)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at vbd.run(PG:99)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at qbz.run(PG:347)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at ocy.run(PG:7)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at sdj.run(PG:44)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at awf.run(PG:275)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at java.lang.Thread.run(Thread.java:1572)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: 	at oeo.run(PG:61)
+12-13 11:50:40.786  1832  2120 W FreshStartManagerImpl: Caused by: sit: Timed out: ogh@269b9f9[status=PENDING, info=[nsv@d443d3e]]
+12-13 11:50:40.834   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:40.997  1003  1296 W libbinder.Binder: Binder transaction to , function: UNKNOWN_FUNCTION_NAME, code: 2, took 1136ms. Data bytes: 3704 Reply bytes: 0 Flags: 17
+12-13 11:50:41.019  2004  2004 V SimultaneousCallingTracker: Received EVENT 102
+12-13 11:50:41.020  2004  2004 D Telephony: isEmergencyPreferredAccount: subId=-1, activeData=-1
+12-13 11:50:41.020  2004  2004 D Telephony: isEmergencyPreferredAccount: Device does not require preference.
+12-13 11:50:41.055   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:41.073  2165  2676 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-13 11:50:41.165  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:41.165  1003  1003 D RecentsView: onTaskRemoved: 21, not handling task stack changes
+12-13 11:50:41.165  1003  1003 D RecentsView: onTaskRemoved: 21, not handling task stack changes
+12-13 11:50:41.174  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-13 11:50:41.174  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-13 11:50:41.195   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:41.277   870   870 D PowerNotificationWarningsGoogleImpl: onReceive: android.intent.action.BATTERY_CHANGED
+12-13 11:50:41.277   870   870 D PulsarController: dispatchIntent: android.intent.action.BATTERY_CHANGED
+12-13 11:50:41.277   870   870 D IncompatibleChargerNotification: dispatchIntent: android.intent.action.BATTERY_CHANGED
+12-13 11:50:41.282   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:41.315   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:41.316   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:41.354  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:41.364  2295  2551 D DesktopExperienceFlags: Toggle override initialized to: false
+12-13 11:50:41.368  2751  2897 W JobInfo : Requested important-while-foreground flag for job35 is ignored and takes no effect
+12-13 11:50:41.382   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={10168} in 67ms
+12-13 11:50:41.382   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:41.383   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:41.405  2759  2759 I eqzc    : SslGuard completed installation.
+12-13 11:50:41.422   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:41.447   870   870 I BatterySaverAutoDisableController: registerChargeLimitModeObserver() force update
+12-13 11:50:41.450   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={20168} in 68ms
+12-13 11:50:41.450  2295  2562 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360235156 windowMillis: -1 intervalMillis: 0]
+12-13 11:50:41.459   870   870 I BatterySaverAutoDisableController: updateAutoDisableLevel: chargeLimit=false, currentLevel=90, targetLevel=90
+12-13 11:50:41.473  2751  2897 W JobInfo : Requested important-while-foreground flag for job36 is ignored and takes no effect
+12-13 11:50:41.493   596  1466 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:41.518   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:41.558  2751  2897 W JobInfo : Requested important-while-foreground flag for job37 is ignored and takes no effect
+12-13 11:50:41.561  2295  2566 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 1354ms. Data bytes: 716 Reply bytes: 4 Flags: 18
+12-13 11:50:41.577   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:41.579   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:41.586   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={10163} in 9ms
+12-13 11:50:41.586   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:41.586   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:41.586   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={20163} in 0ms
+12-13 11:50:41.589  2729  2729 I GoogleRestoreDefaultProcessValidator: Validating WorkManager process
+12-13 11:50:41.595  2797  2797 I Bugle   : DarkModeManager: setDarkMode: -1
+12-13 11:50:41.615  2794  2794 I Finsky:background: [2] Finished reading experiment flags from file [0tGUNCGIkbk4o6-fQ335kUYSKwVj4lusnHT-A5Dsy08] numFlags=2933.
+12-13 11:50:41.662  1711  2716 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.apps.photos/no_backup/androidx.work.workdb
+12-13 11:50:41.691   596   605 I system_server: Background concurrent mark compact GC freed 54MB AllocSpace bytes, 72(1996KB) LOS objects, 33% free, 46MB/70MB, paused 442.028ms,446.928ms total 22.268s
+12-13 11:50:41.710  1711  2716 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.apps.photos/no_backup/androidx.work.workdb
+12-13 11:50:41.723   964  1120 D IpClient/wlan0: addressUpdated: fec0::75e9:5998:be51:de1a/64 on ifindex 16 flags 0x00000900 scope 200
+12-13 11:50:41.734   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:41.811   964  1120 D IpClient/wlan0: addressUpdated: fec0::980:9018:489e:2fb2/64 on ifindex 16 flags 0x00000001 scope 200
+12-13 11:50:41.811   964  1120 W AlarmManager: Unrecognized alarm listener com.android.networkstack.android.net.ip.IpClientLinkObserver$Dhcp6PdPreferredPrefixAlarmListener@a4368a2
+12-13 11:50:41.824   964  1120 D ApfFilter: (wlan0): Ignoring RA RA fe80::2 -> ff02::1 1800s fec0::/64 86400s/14400s  which matches RA fe80::2 -> ff02::1 1800s fec0::/64 86400s/14400s 
+12-13 11:50:41.866  2295  2668 I Icing   : Storage manager: low false usage 1.74MB avail 7.60GB capacity 9.70GB
+12-13 11:50:41.882   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:41.934  2791  2791 D nativeloader: Configuring clns-9 for other apk /data/app/~~SBwScPICHRCSXlRHI5zDSg==/com.google.android.gms-ff0aCuldg-IYgzClucu__g==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~SBwScPICHRCSXlRHI5zDSg==/com.google.android.gms-ff0aCuldg-IYgzClucu__g==/lib/arm64:/data/app/~~SBwScPICHRCSXlRHI5zDSg==/com.google.android.gms-ff0aCuldg-IYgzClucu__g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-13 11:50:41.979  1977  2350 W Finsky  : [54] Wasn't able to fetch the adId: IOException: AdvertisingIdClient cannot reconnect.
+12-13 11:50:41.991   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:42.118  1977  2326 I Finsky  : [52] Showing notification: [ID=play protect default on, Title=Google Play Protect is turned on, Message=This feature protects your device from harmful apps, channelId=account, filtered=0, targetType=1, returnCode=0, uiElementType=926]
+12-13 11:50:42.180   596  1466 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:42.181   596  1466 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-13 11:50:42.181   596  1466 V SafetyCenterRefreshTrac: Refresh with id: cb4bc575-d8b3-4c74-9f50-ae6c90e447fd_0 completed for source id: GoogleRogueTag, user id: 0, duration: null, successful: true, data changed: true, tracking: false, now 2 tracked sources in flight
+12-13 11:50:42.187   870   870 I Choreographer: Skipped 915 frames!  The application may be doing too much work on its main thread.
+12-13 11:50:42.211   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:42.261  2295  2565 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 2701ms. Data bytes: 1968 Reply bytes: 4 Flags: 18
+12-13 11:50:42.297   596   679 W DeveloperVerifierController$Injector$1: mayInterruptIfRunning not supported - ignoring
+12-13 11:50:42.330   596   764 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-13 11:50:42.346   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:42.386   596  1464 D ConnectivityService: requestNetwork for uid/pid:1000/596 asUid: 10162 activeRequest: null callbackRequest: 116 [NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10162 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|BLK
+12-13 11:50:42.395  2729  2936 I GoogleRestoreDefaultProcessValidator: Processes: NONE, true, com.google.android.apps.restore, com.google.android.apps.restore
+12-13 11:50:42.411   596   623 I AppServiceConnection: Disconnected: com.google.android.gms/.systemserviceacl.service.AclProviderService u0
+12-13 11:50:42.500   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:42.586  1711  2109 D DesktopExperienceFlags: Toggle override initialized to: false
+12-13 11:50:42.605  2295  2306 W libbinder.Binder: Binder transaction to com.google.android.gms.phenotype.internal.IPhenotypeService, function: UNKNOWN_FUNCTION_NAME, code: 31, took 3925ms. Data bytes: 444 Reply bytes: 4 Flags: 18
+12-13 11:50:42.611   596   770 D ConnectivityService: NetReassign [117 : null → 101] [c 0] [a 2] [i 132]
+12-13 11:50:42.611  1977  2326 I Finsky  : [52] Done restoring notifications
+12-13 11:50:42.635   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:42.712  2295  2567 W libbinder.Binder: Binder transaction to com.google.android.gms.contextmanager.internal.IContextManagerService, function: UNKNOWN_FUNCTION_NAME, code: 13, took 1321ms. Data bytes: 580 Reply bytes: 4 Flags: 18
+12-13 11:50:42.743  2751  2897 W JobInfo : Requested important-while-foreground flag for job38 is ignored and takes no effect
+12-13 11:50:42.754  2794  2956 D nativeloader: Load /data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/split_config.arm64_v8a.apk!/lib/arm64-v8a/libmappedcountercacheversionjni.so using class loader ns clns-9 (caller=/data/app/~~ea1MySvRkxnAQt8rs0OA5w==/com.android.vending-8wbA9WxzQBOcrpKJKXq0vQ==/base.apk): ok
+12-13 11:50:42.766  1711  2877 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.apps.photos/databases/media_store_extras
+12-13 11:50:42.771   596   764 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10162 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-13 11:50:42.771   596   764 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10162 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-13 11:50:42.771   596   764 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10162 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-13 11:50:42.771   596   764 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10162 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-13 11:50:42.786   596   693 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:50:42.824   596   847 E ConsumerBase: [ImageReader-864x1920f1m1-596-0] abandonLocked: ConsumerBase is abandoned!
+12-13 11:50:42.834   596  1462 W libbinder.Binder: Binder transaction to android.app.IActivityManager, function: UNKNOWN_FUNCTION_NAME, code: 43, took 1319ms. Data bytes: 380 Reply bytes: 8 Flags: 16
+12-13 11:50:42.841  2751  2897 W JobInfo : Requested important-while-foreground flag for job34 is ignored and takes no effect
+12-13 11:50:42.851   596  1475 W libbinder.Binder: Binder transaction to android.app.IActivityManager, function: UNKNOWN_FUNCTION_NAME, code: 22, took 1244ms. Data bytes: 424 Reply bytes: 8 Flags: 18
+12-13 11:50:42.862   596   609 W libbinder.Binder: Binder transaction to android.app.IActivityManager, function: UNKNOWN_FUNCTION_NAME, code: 35, took 1140ms. Data bytes: 272 Reply bytes: 6700 Flags: 18
+12-13 11:50:42.867  1711  1725 W oid.apps.photos: Suspending all threads took: 31.276ms
+12-13 11:50:42.978   964  1120 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-13 11:50:42.995  2295  2742 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 1595ms. Data bytes: 320 Reply bytes: 4 Flags: 18
+12-13 11:50:43.065  2791  2791 V GraphicsEnvironment: Currently set values for:
+12-13 11:50:43.070  2791  2791 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-13 11:50:43.070  2791  2791 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-13 11:50:43.070  2791  2791 V GraphicsEnvironment: com.google.android.gms is not listed in per-application setting
+12-13 11:50:43.070  2791  2791 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-13 11:50:43.081   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:43.166  2751  2751 W SnapshotBootBroadcastReceiver: onReceive: android.intent.action.BOOT_COMPLETED
+12-13 11:50:43.193   964  1120 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-13 11:50:43.201  2791  2791 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-13 11:50:43.219  2751  2751 W SnapshotBootBroadcastReceiver: schedule dailySnapshotJob: 1
+12-13 11:50:43.248  2004  2004 I ImsExternalCallTracker: handleVideoCapabilitiesChanged : isVideoCapable = false
+12-13 11:50:43.248  2004  2004 D ImsExternalCallTracker: refreshCallPullState
+12-13 11:50:43.248  2004  2004 I Telephony: handleVideoCapabilitesChanged. Video capability - false
+12-13 11:50:43.272  2258  2275 W System  : A resource failed to call close. 
+12-13 11:50:43.272  2258  2275 W System  : A resource failed to call close. 
+12-13 11:50:43.278   964  1120 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-13 11:50:43.284  2791  2791 D CompatChangeReporter: Compat change id reported: 407952621; UID 10223; state: ENABLED
+12-13 11:50:43.289  2295  2295 I ChimeraSrvcProxy: com.google.android.gms.location.gnssassistance.GnssAssistanceService returning NullBinder for action android.location.provider.action.GNSS_ASSISTANCE_PROVIDER
+12-13 11:50:43.292  2751  2751 W ChargingOptimizationBootBroadcastReceiver: onReceive: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.settings.intelligence/.modules.battery.impl.chargingoptimization.ChargingOptimizationBootBroadcastReceiver (has extras) }
+12-13 11:50:43.293  2011  2356 D WallpaperPickerGoogleInterceptor: Client call closed with status
+12-13 11:50:43.293  2011  2356 D WallpaperPickerGoogleInterceptor: Intercepted Connected Apps Intent from trailers.
+12-13 11:50:43.293  2011  2356 D WallpaperPickerGoogleInterceptor: Client intercepted Connected Apps Intent from trailers.
+12-13 11:50:43.294  2011  2967 E PhotosApiClient: Execution exception occurred: java.util.concurrent.ExecutionException: io.grpc.StatusRuntimeException: UNAUTHENTICATED: No valid account is logged in.
+12-13 11:50:43.294  2011  2967 D WallpaperCategoryClient: Size of fetched photos: 0
+12-13 11:50:43.302  2011  2249 D GoogleWallpaperCategoryRepository: Successfully fetched CuratedPhotosCategory
+12-13 11:50:43.310  2011  2967 W AppSessionId: Session ID should not be null. We should always call createNewId() before calling getId().
+12-13 11:50:43.315  2295  2295 I ChimeraSrvcProxy: com.google.android.location.internal.server.HardwareArProviderService returning NullBinder for action com.android.location.service.ActivityRecognitionProvider
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: <DWB> Call failed: get_wind_down_data
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 1 milliseconds, 562294 nanoseconds delay) for sfw@1ecd91a[status=PENDING, info=[inputFuture=[sfx@1a8c4b[status=PENDING, setFuture=[vhw@f0ec628[status=PENDING, delegate=[siq@49abf41[status=PENDING]]]]]], function=[propagating=[fyd@96f6ce6]]]]
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at sfu.t(PG:384)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at sfn.get(PG:6)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at shi.get(PG:10)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at com.google.android.apps.wellbeing.api.impl.WellbeingSettingsProvider.i(PG:9)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at com.google.android.apps.wellbeing.api.impl.WellbeingSettingsProvider.call(PG:152)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at android.content.ContentProvider.call(ContentProvider.java:2756)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:648)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:309)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at android.os.Binder.execTransactInternal(Binder.java:1364)
+12-13 11:50:43.321  1832  1862 W WellbeingSettingsProvid: 	at android.os.Binder.execTransact(Binder.java:1323)
+12-13 11:50:43.322  2004  2004 D Telephony: isEmergencyPreferredAccount: subId=1, activeData=-1
+12-13 11:50:43.322  2004  2004 D Telephony: isEmergencyPreferredAccount: Device does not require preference.
+12-13 11:50:43.322  2004  2004 I Telephony: isRttCurrentlySupported -- emergency acct and no device support
+12-13 11:50:43.328  1832  1862 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 21, took 5051ms. Data bytes: 336 Reply bytes: 116 Flags: 18
+12-13 11:50:43.347  2751  2751 W ChargingOptimizationBootBroadcastReceiver: updateChargingOptimizationVisibility: isChargingOptimizationEnabled=false (mobile=false, desktop=false), isBatteryHealthEnabled=false, isChargingOptimizationInjected=false, isBatteryChargingEnabled=false
+12-13 11:50:43.357   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:43.416  2295  2295 I GeoTZService: (REDACTED) Removing geofences. Reason: %s
+12-13 11:50:43.418  2791  2791 D CompatChangeReporter: Compat change id reported: 419020719; UID 10223; state: ENABLED
+12-13 11:50:43.421  2791  2791 D CompatChangeReporter: Compat change id reported: 418924588; UID 10223; state: ENABLED
+12-13 11:50:43.427   596  1406 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@5c701cc9 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: Error loading wind down schedule
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: java.lang.NullPointerException: Attempt to get length of null array
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: 	at cka.a(PG:28)
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: 	at cke.doInBackground(PG:7)
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: 	at android.os.AsyncTask$3.call(AsyncTask.java:396)
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-13 11:50:43.429  2746  2913 E BedtimeDAO: 	at java.lang.Thread.run(Thread.java:1572)
+12-13 11:50:43.457  1003  1003 D RecentsView: onTaskDisplayChanged: 24, new displayId = 0
+12-13 11:50:43.465   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:43.565   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:43.570  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:43.570  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:43.571   596  1032 W InputChannel-JNI: Channel already disposed.
+12-13 11:50:43.594  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@6f3f09d in: PAUSED
+12-13 11:50:43.594  2164  2164 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@6f3f09d
+12-13 11:50:43.618   870   974 I Surface : Creating surface for consumer unnamed-870-3 with slotExpansion=1 for 64 slots
+12-13 11:50:43.619   870   974 I Surface : Creating surface for consumer VRI[test]#3(BLAST Consumer)3 with slotExpansion=1 for 64 slots
+12-13 11:50:43.667   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:43.686  2295  2565 W libbinder.Binder: Binder transaction to android.os.IServiceManager, function: checkService2, code: 4, took 1146ms. Data bytes: 88 Reply bytes: 52 Flags: 0
+12-13 11:50:43.732  2004  2004 I Telephony: TelecomAccountRegistry$AccountEntry: registerPstnPhoneAccount: Registering account=[[ ] PhoneAccount: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, E, UserHandle{0} Capabilities: CallProvider MultiUser PlaceEmerg SimSub  Audio Routes: BESW Schemes: tel voicemail  Extras: Bundle[{android.telecom.extra.SUPPORTS_VIDEO_CALLING_FALLBACK=true}] GroupId: *** SC Restrictions: [ ]] with Telecom. subId=1
+12-13 11:50:43.740  2165  2184 W s.messaging:rcs: Suspending all threads took: 714.038ms
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.772  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ImageCategory
+12-13 11:50:43.773  2011  2249 W DefaultCategoryFactory: Passed category is not of type ThirdPartyAppCategory
+12-13 11:50:43.773  2011  2249 D GoogleWallpaperCategoryRepository: Successfully fetched BackdropWallpaperCategories
+12-13 11:50:43.773  2011  2249 I GoogleWallpaperCategoryRepository: All parallel fetch operations have completed.
+12-13 11:50:43.773  2011  2249 D GoogleWallpaperCategoryRepository: Setting isMainCategoriesFetched to true.
+12-13 11:50:43.773  2295  2295 I GeoTZService: (REDACTED) Removing geofences. Reason: %s
+12-13 11:50:43.782  2751  2751 W PulsarBootBroadcastReceiver: onReceive: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.settings.intelligence/.modules.battery.impl.pulsar.PulsarBootBroadcastReceiver (has extras) }
+12-13 11:50:43.783  2751  2751 W PulsarBootBroadcastReceiver: updatePulsarVisibility, isPulsarEnabled = false
+12-13 11:50:43.792  2751  2751 W PulsarBootBroadcastReceiver: updateBarrelDisabledForciblyState = false
+12-13 11:50:43.827  2794  2794 I Finsky:background: [2] Finished reading experiment flags from file [Se-xCc4LzNyh3UrKMIU2sUf-PUKz4oQEbpKZDMuaFno] numFlags=2202.
+12-13 11:50:43.865   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:43.911  2751  2751 W BatteryWidgetBootBroadcastReceiver: onReceive: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.settings.intelligence/.modules.batterywidget.impl.BatteryWidgetBootBroadcastReceiver (has extras) }
+12-13 11:50:43.916  2759  2759 I dyly    : Scheduling one-off OpaEnabledBroadcastWorker in 30 seconds
+12-13 11:50:43.926   870   920 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-13 11:50:43.935  2794  2794 I Finsky:background: [2] [BGP] Initializing crash detector...
+12-13 11:50:43.941  2751  2897 W JobInfo : Requested important-while-foreground flag for job40 is ignored and takes no effect
+12-13 11:50:43.946  2295  2295 D BoundBrokerSvc: onUnbind: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-13 11:50:43.956  2751  2751 W BatteryWidgetUtils: isPrivateProfile: false
+12-13 11:50:43.965  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-13 11:50:43.965  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-13 11:50:43.975  2794  2794 I Finsky:background: [2] aoht - Registering in memory receiver for android.intent.action.PACKAGE_ADDED and android.intent.action.PACKAGE_REMOVED
+12-13 11:50:43.988  2751  2751 W BatteryWidgetUtils: isPrivateProfile: false
+12-13 11:50:43.989  2751  2751 W BatteryWidgetUtils: isPrivateProfile: false
+12-13 11:50:43.996  2295  2551 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.gms/databases/phenotype.db
+12-13 11:50:44.002   596  1516 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-13 11:50:44.007  2820  2850 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-13 11:50:44.008  2820  2850 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-13 11:50:44.008  2820  2850 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-13 11:50:44.023  2820  2850 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-13 11:50:44.024  2820  2850 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-13 11:50:44.028   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.041   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.111  2004  2004 V SimultaneousCallingTracker: Received EVENT 101
+12-13 11:50:44.111  2004  2004 D SimultaneousCallingTracker: Ignoring updatePhoneMapAndSimultaneousCallSupportMap since device is not DSDA capable.
+12-13 11:50:44.158   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.231  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:44.239  2751  2751 W BatteryWidgetUtils: charging optimization exists!
+12-13 11:50:44.239  2751  2751 W BatteryWidgetUtils: updateAdaptiveChargingVisibilityInSettings() = true
+12-13 11:50:44.245  2751  2751 W BatteryWidgetUtils: Reset charging policy since Charging optimization doesn't exist!
+12-13 11:50:44.245   596   770 D MultinetworkPolicyTracker: onActiveDataSubscriptionIdChanged from -1 to 1
+12-13 11:50:44.246   596   770 D MultinetworkPolicyTracker: registerTelephonyCallback for subId:1
+12-13 11:50:44.276   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.377  2295  2745 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 2116ms. Data bytes: 744 Reply bytes: 4 Flags: 18
+12-13 11:50:44.399   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.585   596   619 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-13 11:50:44.590   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.692   596   770 D MultinetworkPolicyTracker: unregisterTelephonyCallback for subId:-1
+12-13 11:50:44.696  2794  2794 D CompatChangeReporter: Compat change id reported: 458413887; UID 10157; state: ENABLED
+12-13 11:50:44.748  2164  2164 D VRI[ComponentActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-13 11:50:44.758   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.862   596  1465 D SafetySourceDataValidat: No cert check requested for package com.android.phone
+12-13 11:50:44.887   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.893  1977  2727 I Finsky  : [106] setup::PAI: SIM loaded, prefetching preloads
+12-13 11:50:44.915  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:44.916  1977  2856 I Finsky  : [109] setup::PAI: Prefetching preloads for account null (last fetch account was null)
+12-13 11:50:44.916  1977  2856 W Finsky  : [109] For unauth, use getDfeApiNonAuthenticated() instead!
+12-13 11:50:44.917  1977  2856 I Finsky  : [109] getDfeApiOrNonauthenticated is returning unauth api
+12-13 11:50:44.920  1977  2856 I Finsky  : [109] Fetching GL extensions.
+12-13 11:50:44.934   596   961 D FileUtils: Rounded bytes from 4105711616 to 8000000000
+12-13 11:50:44.945   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:44.983  2004  2004 I Telephony: PstnIncomingCallNotifier: Unregistering: [0]
+12-13 11:50:44.983  2004  2004 D Telephony: Unregistering: Handler (com.android.internal.telephony.GsmCdmaPhone) {b2fdb2b}
+12-13 11:50:45.005  2004  2004 I Telephony: TelecomAccountRegistry: setupAccounts: Found 1 phones.  Attempting to register.
+12-13 11:50:45.006  2004  2004 I Telephony: TelecomAccountRegistry: setupAccounts: Phone with subscription id 1
+12-13 11:50:45.009  2759  2759 I dbtm    : Initializing GMS Compliance Client Library...
+12-13 11:50:45.010  2759  2759 I dbtm    : Checking for device compliance...
+12-13 11:50:45.023  1977  1977 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED_FOR_CONNECTION, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+12-13 11:50:45.029  2759  2759 I dbtm    : Completed library init.
+12-13 11:50:45.043  2794  2794 I Endpoint: Created gRPC endpoint for service class com.google.frameworks.client.data.android.server.play.BackgroundProcessEndpointService
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: No service published for: ethernet
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:176)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$169.createService(SystemServiceRegistry.java:2654)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2784)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:2297)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2450)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:991)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1849)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2830)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2804)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:558)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$ActiveDataSubIdListener.onActiveDataSubscriptionIdChanged(Tethering.java:534)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.telephony.PhoneStateListener$IPhoneStateListenerStub.lambda$onActiveDataSubIdChanged$56(PhoneStateListener.java:1622)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.telephony.PhoneStateListener$IPhoneStateListenerStub$$ExternalSyntheticLambda15.run(D8$$SyntheticClass:0)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:1095)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:397)
+12-13 11:50:45.082   964  1093 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:139)
+12-13 11:50:45.096  2794  2794 I Finsky:background: [2] This process start was not selected for Play memory metrics collection.
+12-13 11:50:45.103   596  1516 W libbinder.Binder: Binder transaction to android.app.job.IJobScheduler, function: UNKNOWN_FUNCTION_NAME, code: 2, took 1283ms. Data bytes: 1144 Reply bytes: 8 Flags: 18
+12-13 11:50:45.106  2751  2751 W CardCollectorJobService: refreshJob, cancel job.
+12-13 11:50:45.117  2004  2004 V SimultaneousCallingTracker: Device is not simultaneous calling capable
+12-13 11:50:45.129   596   961 W InputChannel-JNI: Channel already disposed.
+12-13 11:50:45.134   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:45.174  2004  2004 D Telephony: isEmergencyPreferredAccount: subId=1, activeData=-1
+12-13 11:50:45.174  2004  2004 D Telephony: isEmergencyPreferredAccount: Device does not require preference.
+12-13 11:50:45.214  2295  2565 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 2675ms. Data bytes: 880 Reply bytes: 4 Flags: 18
+12-13 11:50:45.216   596  1032 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:50:45.220  2791  2791 I ProviderInstaller: Installed default security provider AndroidOpenSSL (via CompatProvider)
+12-13 11:50:45.234   596  1462 W libbinder.Binder: Binder transaction to android.app.job.IJobScheduler, function: UNKNOWN_FUNCTION_NAME, code: 1, took 1251ms. Data bytes: 952 Reply bytes: 8 Flags: 18
+12-13 11:50:45.245  2004  2004 I Telephony: isRttCurrentlySupported -- regular acct, hasVoiceAvailability: false
+12-13 11:50:45.245  2004  2004 I Telephony:  isRttSupported: false
+12-13 11:50:45.245  2004  2004 I Telephony:  alwaysAllowWhileRoaming: false
+12-13 11:50:45.245  2004  2004 I Telephony:  isRoaming: false
+12-13 11:50:45.245  2004  2004 I Telephony:  isOnWfc: false
+12-13 11:50:45.273  2820  2820 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@2922142
+12-13 11:50:45.274  2820  2820 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 navigationBars:[0,0,0,63] mandatorySystemGestures:[0,0,0,84] 
+12-13 11:50:45.277   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:45.287  2295  2562 I ctxmgr  : (REDACTED) [WorkManager] Long workInfo: %s
+12-13 11:50:45.292  2820  2820 I Surface : Creating surface for consumer unnamed-2820-1 with slotExpansion=1 for 64 slots
+12-13 11:50:45.294  2820  2820 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-13 11:50:45.391   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:45.437  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@6f3f09d in: STOPPED
+12-13 11:50:45.438  2164  2164 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@6f3f09d
+12-13 11:50:45.554   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:45.554   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:45.590   596   615 I ActivityTaskManager: Displayed com.rotarylauncher.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +2s81ms
+12-13 11:50:45.606  2791  2990 D CompatChangeReporter: Compat change id reported: 458413887; UID 10223; state: ENABLED
+12-13 11:50:45.614  2004  2004 I Telephony: TelecomAccountRegistry$AccountEntry: registerPstnPhoneAccount: Registering account=[[ ] PhoneAccount: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} Capabilities: CallProvider MultiUser PlaceEmerg SimSub  Audio Routes: BESW Schemes: tel voicemail  Extras: Bundle[{android.telecom.extra.SUPPORTS_VIDEO_CALLING_FALLBACK=true}] GroupId: *** SC Restrictions: [ ]] with Telecom. subId=1
+12-13 11:50:45.633  1977  2367 I HeterodyneSyncer: Syncing with Heterodyne. Reason: 1
+12-13 11:50:45.694   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:45.694   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:45.699  2295  2566 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 1, took 2777ms. Data bytes: 448 Reply bytes: 80 Flags: 18
+12-13 11:50:45.700  1361  1377 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 21, took 2450ms. Data bytes: 372 Reply bytes: 120 Flags: 18
+12-13 11:50:45.701  1977  2367 I Finsky  : [61] Sending Heterodyne sync request for package com.android.vending
+12-13 11:50:45.733  1003  1014 W s.nexuslauncher: Suspending all threads took: 640.621ms
+12-13 11:50:45.770  2759  2911 D nativeloader: Load /product/priv-app/Velvet/Velvet.apk!/lib/arm64-v8a/libdatastore_shared_counter.so using class loader ns product-clns-9 (caller=/product/priv-app/Velvet/Velvet.apk): ok
+12-13 11:50:45.780  2759  2764 W earchbox:search: Suspending all threads took: 9.304ms
+12-13 11:50:45.790  1711  1711 W JobService: onNetworkChanged() not implemented in com.google.android.apps.photos.jobqueue.PhotosJobQueueJobsService. Must override in a subclass.
+12-13 11:50:45.803   596   764 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-13 11:50:45.827   596   961 D FileUtils: Rounded bytes from 4105711616 to 8000000000
+12-13 11:50:45.838  1977  1977 W JobService: onNetworkChanged() not implemented in com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain. Must override in a subclass.
+12-13 11:50:45.852  2004  2004 I PhoneInterfaceManager: setVoiceServiceStateOverride: subId=1, phone=Handler (com.android.internal.telephony.GsmCdmaPhone) {b2fdb2b}, hasService=false, callingPackage=com.android.server.telecom
+12-13 11:50:45.853  2004  2004 I Telephony: TelecomAccountRegistry$AccountEntry: Registered phoneAccount: [[ ] PhoneAccount: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} Capabilities: CallProvider MultiUser PlaceEmerg SimSub  Audio Routes: BESW Schemes: tel voicemail  Extras: Bundle[{android.telecom.extra.SUPPORTS_VIDEO_CALLING_FALLBACK=true}] GroupId: *** SC Restrictions: [ ]] with handle: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-13 11:50:45.854  2004  2004 I Telephony: PstnIncomingCallNotifier: Registering: [0]
+12-13 11:50:45.854  2004  2004 D Telephony: Registering: Handler (com.android.internal.telephony.GsmCdmaPhone) {b2fdb2b}
+12-13 11:50:45.864  2295  2302 W gle.android.gms: Suspending all threads took: 593.567ms
+12-13 11:50:45.876  2004  2004 W Telephony: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: code: 1
+12-13 11:50:45.883  2004  2004 W Telephony: registerImsRegistrationCallback: registration failed, no ImsService available. Exception: code: 1
+12-13 11:50:45.883  2004  2004 D Telephony: Finished registering mSimultaneousCallingTrackerListener for phoneId = 0; subId = 1
+12-13 11:50:45.894   870   875 W ndroid.systemui: Suspending all threads took: 40.796ms
+12-13 11:50:45.906  2004  2004 I Telephony: TelecomAccountRegistry: Unregistering phone account ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, E, UserHandle{0}.
+12-13 11:50:45.909  2165  2571 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+12-13 11:50:45.916  2791  3001 I GMS_MM_Logger: (REDACTED) Start time: %s
+12-13 11:50:45.930  2004  2004 I Telephony: PstnIncomingCallNotifier: Unregistering: [0]
+12-13 11:50:45.936  2165  2676 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[6d8d9ce8-5e97]>Handler" thread_id=66 ]
+12-13 11:50:45.939  2004  2004 D Telephony: Unregistering: Handler (com.android.internal.telephony.GsmCdmaPhone) {b2fdb2b}
+12-13 11:50:45.939  2004  2004 I PhoneInterfaceManager: unregisterMmTelCapabilityCallback: 1 is inactive, ignoring unregister.
+12-13 11:50:45.939  2004  2004 I PhoneInterfaceManager: unregisterImsRegistrationCallback: 1is inactive, ignoring unregister.
+12-13 11:50:45.939   870   877 W System  : A resource failed to call release. 
+12-13 11:50:45.943  2004  2004 I Telephony: TelecomAccountRegistry: setupAccounts: Found 1 phones.  Attempting to register.
+12-13 11:50:45.943  2004  2004 I Telephony: TelecomAccountRegistry: setupAccounts: Phone with subscription id 1
+12-13 11:50:45.963  2004  2004 V SimultaneousCallingTracker: Device is not simultaneous calling capable
+12-13 11:50:45.987  2004  2004 D Telephony: isEmergencyPreferredAccount: subId=1, activeData=-1
+12-13 11:50:45.987  2004  2004 D Telephony: isEmergencyPreferredAccount: Device does not require preference.
+12-13 11:50:46.029  2295  2742 W gle.android.gms: Weak pointer dereference blocked for 72 milliseconds.
+12-13 11:50:46.057   870  1071 D ShadeStatusBarComponentsInteractor#homeStatusBarComponent: newValue: com.google.android.systemui.dagger.DaggerSysUIGoogleGlobalRootComponent$HomeStatusBarComponentImpl@5ad152
+12-13 11:50:46.058   870  1071 D ShadeStatusBarComponentsInteractor#phoneStatusBarViewController: newValue: com.android.systemui.statusbar.phone.PhoneStatusBarViewController@9de4c23
+12-13 11:50:46.060  2004  2004 I Telephony: isRttCurrentlySupported -- regular acct, hasVoiceAvailability: false
+12-13 11:50:46.060  2004  2004 I Telephony:  isRttSupported: false
+12-13 11:50:46.060  2004  2004 I Telephony:  alwaysAllowWhileRoaming: false
+12-13 11:50:46.060  2004  2004 I Telephony:  isRoaming: false
+12-13 11:50:46.060  2004  2004 I Telephony:  isOnWfc: false
+12-13 11:50:46.065   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:46.065   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:46.080  1977  2856 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-13 11:50:46.081  1977  2856 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-13 11:50:46.081  1977  2856 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-13 11:50:46.102  2751  2977 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.settings.intelligence/shared_prefs/slice_index_prefs.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-13 11:50:46.106  2295  2562 W gle.android.gms: Weak pointer dereference blocked for 120 milliseconds.
+12-13 11:50:46.111  2751  2897 W JobInfo : Requested important-while-foreground flag for job41 is ignored and takes no effect
+12-13 11:50:46.120  2759  2911 I drty    : (REDACTED) Gemini app was installed: %s
+12-13 11:50:46.144  2791  2968 I hkst    : (REDACTED) Shared storage file not found for %s
+12-13 11:50:46.178  2295  2640 I GeoTZService: (REDACTED) Geofences removed successfully. Reason: %s
+12-13 11:50:46.182  2295  2548 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 1, took 2480ms. Data bytes: 384 Reply bytes: 80 Flags: 18
+12-13 11:50:46.203  2751  2964 W JobInfo : Requested important-while-foreground flag for job42 is ignored and takes no effect
+12-13 11:50:46.205  2004  2004 I Telephony: TelecomAccountRegistry$AccountEntry: registerPstnPhoneAccount: Registering account=[[ ] PhoneAccount: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} Capabilities: CallProvider MultiUser PlaceEmerg SimSub  Audio Routes: BESW Schemes: tel voicemail  Extras: Bundle[{android.telecom.extra.SUPPORTS_VIDEO_CALLING_FALLBACK=true}] GroupId: *** SC Restrictions: [ ]] with Telecom. subId=1
+12-13 11:50:46.227   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:46.227   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:46.237  2165  2676 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-13 11:50:46.240  2759  2971 D nativeloader: Load /product/priv-app/Velvet/Velvet.apk!/lib/arm64-v8a/libmappedcountercacheversionjni.so using class loader ns product-clns-9 (caller=/product/priv-app/Velvet/Velvet.apk!classes3.dex): ok
+12-13 11:50:46.307   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:46.308   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:46.308   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={10115} in 1ms
+12-13 11:50:46.357   596   764 D WifiConfigStore: Writing to stores completed in 483 ms.
+12-13 11:50:46.374  2791  3001 I GMS_MM_Logger: Started.
+12-13 11:50:46.377  2751  2964 W JobInfo : Requested important-while-foreground flag for job43 is ignored and takes no effect
+12-13 11:50:46.466  2791  2816 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:7 and remote module com.google.android.gms.googlecertificates:0
+12-13 11:50:46.466  2791  2816 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
+12-13 11:50:46.698   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:46.735   385  2169 W resolv  : SSL_connect write error 0, mark 0xf0065: Try again
+12-13 11:50:46.737   385  2169 W resolv  : TLS Handshake failed
+12-13 11:50:46.743   385  2169 W resolv  : query failed
+12-13 11:50:46.743   385  2169 W resolv  : validateDnsTlsServer returned 0 for {10.0.2.3/}
+12-13 11:50:46.743   385  2169 W resolv  : Validation failed
+12-13 11:50:46.753  2751  2964 W JobInfo : Requested important-while-foreground flag for job44 is ignored and takes no effect
+12-13 11:50:46.795  2004  2004 I PhoneInterfaceManager: setVoiceServiceStateOverride: subId=1, phone=Handler (com.android.internal.telephony.GsmCdmaPhone) {b2fdb2b}, hasService=false, callingPackage=com.android.server.telecom
+12-13 11:50:46.828  2004  2004 I Telephony: TelecomAccountRegistry$AccountEntry: Registered phoneAccount: [[ ] PhoneAccount: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} Capabilities: CallProvider MultiUser PlaceEmerg SimSub  Audio Routes: BESW Schemes: tel voicemail  Extras: Bundle[{android.telecom.extra.SUPPORTS_VIDEO_CALLING_FALLBACK=true}] GroupId: *** SC Restrictions: [ ]] with handle: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-13 11:50:46.828  2004  2004 I Telephony: PstnIncomingCallNotifier: Registering: [0]
+12-13 11:50:46.828  2004  2004 D Telephony: Registering: Handler (com.android.internal.telephony.GsmCdmaPhone) {b2fdb2b}
+12-13 11:50:46.829  2004  2004 W Telephony: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: code: 1
+12-13 11:50:46.829  2004  2004 W Telephony: registerImsRegistrationCallback: registration failed, no ImsService available. Exception: code: 1
+12-13 11:50:46.829  2004  2004 D Telephony: Finished registering mSimultaneousCallingTrackerListener for phoneId = 0; subId = 1
+12-13 11:50:46.838   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:46.852   596   768 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 8
+12-13 11:50:46.852   596   768 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 16
+12-13 11:50:46.852   596   768 D Nl80211Native: Ignoring unsupported scan type 2
+12-13 11:50:46.852   596   768 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{56}, nlmsg_type{29()}, nlmsg_flags{5(NLM_F_REQUEST|NLM_F_ACK)}, nlmsg_seq{26}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{33}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{-32723}, nla_value{04000000}, }, StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }, StructNlAttr{ nla_len{12}, nla_type{-32724}, nla_value{0800000085090000}, }, StructNlAttr{ nla_len{8}, nla_type{158}, nla_value{00000000}, }]} }
+12-13 11:50:46.862  2791  2816 W GoogleCertificates: GoogleCertificates has been initialized already
+12-13 11:50:46.864   596  1465 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:50:46.864   596  1465 W PackageInfo: Large parcel: size=19324 pkg=com.google.android.googlequicksearchbox uid=10163 prevAllowSquashing=false
+12-13 11:50:46.882   596   768 I Nl80211Proxy: Received NLMSG_ERROR with error 0 for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{56}, nlmsg_type{29()}, nlmsg_flags{5(NLM_F_REQUEST|NLM_F_ACK)}, nlmsg_seq{26}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{33}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{-32723}, nla_value{04000000}, }, StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }, StructNlAttr{ nla_len{12}, nla_type{-32724}, nla_value{0800000085090000}, }, StructNlAttr{ nla_len{8}, nla_type{158}, nla_value{00000000}, }]} }
+12-13 11:50:46.885   596  1462 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:50:46.885   596  1462 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:50:46.885   596  1462 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:50:46.885   596  1462 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:50:46.959   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.045  2004  2602 D SatelliteAccessController: EVENT_COUNTRY_CODE_CHANGED
+12-13 11:50:47.045  2004  2602 D SatelliteAccessController: handleSatelliteAllowedRegionPossiblyChanged
+12-13 11:50:47.045  2004  2602 D SatelliteAccessController: setIsSatelliteAllowedRegionPossiblyChanged : true
+12-13 11:50:47.045  2004  2602 D SatelliteAccessController: requestIsCommunicationAllowedForCurrentLocation : shouldIgnoreAllowedStateCache= false
+12-13 11:50:47.047  2004  2602 D AccessControllerMetricsStats: setTriggeringEvent: triggering event = 2
+12-13 11:50:47.047  2004  2602 D SatelliteAccessController: REQUEST_IS_COMMUNICATION_ALLOWED
+12-13 11:50:47.047  2004  2602 D SatelliteAccessController: handleRequestIsCommunicationAllowed : shouldIgnoreAllowedStateCache = false
+12-13 11:50:47.048  2004  2602 D AccessControllerMetricsStats: setTriggeringEvent: triggering event = 1
+12-13 11:50:47.048  2004  2602 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-13 11:50:47.048  2004  2602 D SatelliteController: [incrementResultReceiverCount] : SAC:requestIsCommunicationAllowedForCurrentLocation | ResultReceiver total count= 2
+12-13 11:50:47.056  2004  2400 D SatelliteController: REQUEST_IS_SATELLITE_SUPPORTED
+12-13 11:50:47.056  2004  2400 D SatelliteController: handleRequestIsSatelliteSupported
+12-13 11:50:47.056  2004  2400 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-13 11:50:47.056  2004  2400 E SatelliteModemInterface: requestIsSatelliteSupported: Satellite service is unavailable.
+12-13 11:50:47.057  2004  2400 E SatelliteServiceUtils: isSatelliteSupported SatelliteException: android.telephony.satellite.SatelliteManager$SatelliteException
+12-13 11:50:47.057  2004  2400 D SatelliteServiceUtils: isSatelliteSupported error: 10
+12-13 11:50:47.058  2004  2602 D SatelliteAccessController: EVENT_IS_SATELLITE_SUPPORTED_DONE
+12-13 11:50:47.059  2004  2602 D SatelliteAccessController: handleIsSatelliteSupportedResult: resultCode=10
+12-13 11:50:47.059  2004  2602 D SatelliteAccessController: sendSatelliteAllowResultToReceivers : resultCode is 10
+12-13 11:50:47.059  2004  2602 D SatelliteAccessController: query satellite allowed for current location, resultCode=10, resultData=Bundle[{}]
+12-13 11:50:47.059  2004  2602 D SatelliteAccessController: Stop retry validating the possible change in satellite allowed region
+12-13 11:50:47.060  2004  2602 D SatelliteController: [decrementResultReceiverCount] : SAC:requestIsCommunicationAllowedForCurrentLocation | ResultReceiver total count=1
+12-13 11:50:47.062   596   764 D WifiNative: Scan result ready event
+12-13 11:50:47.066  2004  2602 D SatelliteAccessController: setIsSatelliteAllowedRegionPossiblyChanged : false
+12-13 11:50:47.067  2004  2602 D ControllerMetricsStats: reportFailedSatelliteAccessCheckCount:ControllerParams(, countOfSatelliteServiceEnablementsSuccess=0, countOfSatelliteServiceEnablementsFail=0, countOfOutgoingDatagramSuccess=0, countOfOutgoingDatagramFail=0, countOfIncomingDatagramSuccess=0, countOfIncomingDatagramFail=0, countOfDatagramTypeSosSms=0, countOfDatagramTypeSosSms=0, countOfDatagramTypeLocationSharing=0, countOfDatagramTypeLocationSharing=0, serviceUptimeSec=0, batteryConsumptionPercent=0, batteryChargedTimeSec=0, countOfDemoModeSatelliteServiceEnablementsSuccess=0, countOfDemoModeSatelliteServiceEnablementsFail=0, countOfDemoModeOutgoingDatagramSuccess=0, countOfDemoModeOutgoingDatagramFail=0, countOfDemoModeIncomingDatagramSuccess=0, countOfDemoModeIncomingDatagramFail=0, countOfDatagramTypeKeepAliveSuccess=0, countOfDatagramTypeKeepAliveFail=0, countOfAllowedSatelliteAccess=0, countOfDisallowedSatelliteAccess=0, countOfSatelliteAccessCheckFail=1, isProvisioned=false, carrierId=-1, countOfSatelliteAllowedStateChangedEvents=0, countOfSuccessfulLocationQueries=0, countOfFailedLocationQueries=0, countOfP2PSmsAvailableNotificationShown=0, countOfP2PSmsAvailableNotificationRemoved=0, isNtnOnlyCarrier=false, versionOfSatelliteAccessConfig=0, countOfIncomingDatagramTypeSosSmsSuccess=0, countOfIncomingDatagramTypeSosSmsFail=0, countOfOutgoingDatagramTypeSmsSuccess=0, countOfOutgoingDatagramTypeSmsFail=0, countOfIncomingDatagramTypeSmsSuccess=0, countOfIncomingDatagramTypeSmsFail=0, carrierRoamingSatelliteConfigVersion=0, maxAllowedDataMode=0, supportedConnectionMode=0)
+12-13 11:50:47.067  2004  2602 D ControllerMetricsStats: reportCurrentVersionOfSatelliteAccessConfig:0
+12-13 11:50:47.068  2004  2602 D AccessControllerMetricsStats: setLocationQueryTimeMillis: location query time = 0
+12-13 11:50:47.068  2004  2602 D AccessControllerMetricsStats: setTotalCheckingTime: location query time = 12
+12-13 11:50:47.068  2004  2602 D AccessControllerMetricsStats: setIsAllowed: allowed=false
+12-13 11:50:47.070  2004  2602 D SatelliteController: mLastEmergencyCallTime is 0, isInEmergencyMode() return false
+12-13 11:50:47.070  2004  2602 D AccessControllerMetricsStats: setIsEmergency: emergency =false
+12-13 11:50:47.070  2004  2602 D AccessControllerMetricsStats: setResult: result = 10
+12-13 11:50:47.071  2004  2602 D SatelliteController: getSatelliteCarrierId: returns UNKNOWN_CARRIER_ID
+12-13 11:50:47.071  2004  2602 D AccessControllerMetricsStats: setCarrierId: Carrier ID = -1
+12-13 11:50:47.071  2004  2602 D AccessControllerMetricsStats: setIsNtnOnlyCarrier: isNtnOnlyCarrier = false
+12-13 11:50:47.071  2004  2602 D AccessControllerMetricsStats: reportAccessControllerMetrics: AccessControllerParams(, AccessControlType=0, LocationQueryTime=0, OnDeviceLookupTime=0, TotalCheckingTime=12, IsAllowed=false, IsEmergency=false, ResultCode=10, CountryCodes=[], ConfigDataSource=4, CarrierId=-1, TriggeringEvent=1, IsNtnOnlyCarrier=false, supportedConnectionMode=0, sessionConnectionMode=0)
+12-13 11:50:47.078   596   768 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{20}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{27}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{5}, version{1}, reserved{0} }}, attributes{[]} }
+12-13 11:50:47.079   596   768 I Nl80211Proxy: Received NLMSG_DONE for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{20}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{27}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{5}, version{1}, reserved{0} }}, attributes{[]} }
+12-13 11:50:47.080   596   768 W Nl80211Utils: Malformed NEW_INTERFACE response: missing attributes
+12-13 11:50:47.080   596   768 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{28}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{28}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{32}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }]} }
+12-13 11:50:47.085  2791  3001 I Watchcat: Started
+12-13 11:50:47.085   596   768 I Nl80211Proxy: Received NLMSG_DONE for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{28}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{28}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{32}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }]} }
+12-13 11:50:47.094  1977  1981 W android.vending: Suspending all threads took: 69.227ms
+12-13 11:50:47.104   596   764 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-13 11:50:47.113   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.172   870   870 I Surface : Creating surface for consumer unnamed-870-4 with slotExpansion=1 for 64 slots
+12-13 11:50:47.173   870   870 I Surface : Creating surface for consumer VRI[StatusBar]#4(BLAST Consumer)4 with slotExpansion=1 for 64 slots
+12-13 11:50:47.179  2004  2004 D Telephony: isEmergencyPreferredAccount: subId=1, activeData=-1
+12-13 11:50:47.179  2004  2004 D Telephony: isEmergencyPreferredAccount: Device does not require preference.
+12-13 11:50:47.181  2820  2820 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: statusBars:[0,63,0,0] mandatorySystemGestures:[0,63,0,84] 
+12-13 11:50:47.191   596   859 D UwbCountryCode: Telephony Country code changed to: 
+12-13 11:50:47.192   596   859 D UwbCountryCode: Set telephony country code to: , last country code to: us for slotIdx: 0
+12-13 11:50:47.192   596   859 D UwbCountryCode: Received empty telephony country code
+12-13 11:50:47.192   596   859 D UwbCountryCode: setCountryCode to US
+12-13 11:50:47.192   596   859 I NativeUwbManager: setCountryCode: US
+12-13 11:50:47.192   596   859 D uwb     : uwb_uci_jni_rust::uci_jni_android_new: Java_com_android_server_uwb_jni_NativeUwbManager_nativeSetCountryCode: enter
+12-13 11:50:47.192   596   859 D uwb     : uwb_uci_jni_rust::uci_jni_android_new: Country code: [85, 83]
+12-13 11:50:47.195   596  1251 D uwb     : uwb_core::uci::uci_manager: Received cmd: SendUciCommand { cmd: AndroidSetCountryCode { country_code: CountryCode([85, 83]) } }
+12-13 11:50:47.201   596  1251 D uwb     : uwb_core::uci::uci_manager: UwbUciWakelock acquired successfully
+12-13 11:50:47.203   596   624 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c2dbf4e3 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-13 11:50:47.205   596   764 D WifiService: Country code changed to :
+12-13 11:50:47.206   596   764 D WifiCountryCode: Set telephony country code to: 
+12-13 11:50:47.206   596   764 D WifiCountryCode: updateCountryCode to null
+12-13 11:50:47.206   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.255  2004  2004 D MultiSimSettingController: notifySubscriptionInfoChanged
+12-13 11:50:47.270   596   596 V ThreadNetwork: [CountryCode] VERBOSE Set telephony country code to: , last country code to: us for slotIndex: 0
+12-13 11:50:47.331   596   596 I ThreadNetwork: [CountryCode] Ignoring already set country code us
+12-13 11:50:47.333   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.344   456   456 D android.hardware.uwb: uwb_default_hal::uwb_chip: sendUciMessage
+12-13 11:50:47.344   456   456 D android.hardware.uwb: uwb_default_hal::uwb_chip:  --> [44, 1, 0, 2, 85, 83]
+12-13 11:50:47.371   456   466 D android.hardware.uwb: uwb_default_hal::uwb_chip:  <-- [76, 1, 0, 1, 0]
+12-13 11:50:47.379  2791  2816 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 1081ms. Data bytes: 320 Reply bytes: 4 Flags: 18
+12-13 11:50:47.403   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.443  2295  2548 I gle.android.gms: IncrementDisableThreadFlip blocked for 540.640ms
+12-13 11:50:47.445  2295  2668 I gle.android.gms: IncrementDisableThreadFlip blocked for 523.525ms
+12-13 11:50:47.445  2295  2570 I gle.android.gms: IncrementDisableThreadFlip blocked for 161.540ms
+12-13 11:50:47.528   387   387 D Zygote  : Forked child process 3034
+12-13 11:50:47.559   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.619  2004  2439 D CellBroadcastConfigTracker-0: SubId changed from -1 to 1
+12-13 11:50:47.638   596   859 I UwbServiceCore: Received onCountryCodeChanged() with countryCode = US
+12-13 11:50:47.638   596   859 D UwbServiceCore: notifyAdapterState(): adapterState = 1, reason = 3
+12-13 11:50:47.638   596   859 D UwbServiceCore: Resetting cached specifications
+12-13 11:50:47.657  3034  3034 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10144
+12-13 11:50:47.667   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.756  2258  2647 I HeadsetPhoneState: stopListenForPhoneState: no listener
+12-13 11:50:47.756  2258  2647 W HeadsetPhoneState: startListenForPhoneState: no event to listen
+12-13 11:50:47.764  2295  2295 I ChimeraSrvcProxy: com.google.android.gms.location.gnssassistance.GnssAssistanceService returning NullBinder for action android.location.provider.action.GNSS_ASSISTANCE_PROVIDER
+12-13 11:50:47.771  3034  3034 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10144/pid_3034
+12-13 11:50:47.781   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.834   596  1251 D uwb     : uwb_core::uci::uci_manager: Releasing UwbUciWakelock
+12-13 11:50:47.835   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:47.859   596   764 E WifiDataStall: onDataConnectionStateChanged unexpected State: -1
+12-13 11:50:47.876  2165  2665 I BugleRcsEngine: SIM state event delay enabled: attempts 2, maxAttempts 3, delaySeconds 90 MSIM delayseconds 90, effective delay seconds 90 [CONTEXT thread_id=65 ]
+12-13 11:50:47.911   596   770 D InetDiagMessage: Destroyed 2 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:47.911   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={10202} in 77ms
+12-13 11:50:47.918   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:47.956   596   596 I AS.AudioService: onSubscriptionsChanged()
+12-13 11:50:47.960   596   761 D NetworkStats: RAT type listener registered for sub 1
+12-13 11:50:47.975  2165  2665 I BugleRcsEngine: posted simEventProcessTask to handler with delay 90 [CONTEXT thread_id=65 ]
+12-13 11:50:47.980  2295  2554 I gle.android.gms: IncrementDisableThreadFlip blocked for 1.033s
+12-13 11:50:47.981   596   764 E MboOceController: onDataConnectionStateChanged unexpected State: -1
+12-13 11:50:47.987  2295  2295 I ChimeraSrvcProxy: com.google.android.location.internal.server.HardwareArProviderService returning NullBinder for action com.android.location.service.ActivityRecognitionProvider
+12-13 11:50:47.992  1977  1977 I Finsky  : [2] onSubscriptionsChanged
+12-13 11:50:47.994  2004  2004 D MultiSimSettingController: notifySubscriptionInfoChanged
+12-13 11:50:47.999  1361  1654 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 21, took 1943ms. Data bytes: 364 Reply bytes: 92 Flags: 18
+12-13 11:50:48.004   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:48.004   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:48.004   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={20202} in 93ms
+12-13 11:50:48.005   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:48.005   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:48.005   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={10164} in 1ms
+12-13 11:50:48.005   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-13 11:50:48.005   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-13 11:50:48.005   596   770 D InetDiagMessage: Destroyed live tcp sockets for uids={20164} in 0ms
+12-13 11:50:48.008  2295  2295 I GeoTZService: (REDACTED) Removing geofences. Reason: %s
+12-13 11:50:48.026  2004  2723 I m.android.phone: IncrementDisableThreadFlip blocked for 5.059ms
+12-13 11:50:48.027  2004  2826 I m.android.phone: IncrementDisableThreadFlip blocked for 15.139ms
+12-13 11:50:48.030  1977  1977 I Finsky  : [2] onSubscriptionsChanged
+12-13 11:50:48.032  2258  2647 I HeadsetPhoneState: stopListenForPhoneState: no listener
+12-13 11:50:48.032  2258  2647 W HeadsetPhoneState: startListenForPhoneState: no event to listen
+12-13 11:50:48.037  2004  2312 I m.android.phone: IncrementDisableThreadFlip blocked for 25.820ms
+12-13 11:50:48.040  2004  2398 I m.android.phone: IncrementDisableThreadFlip blocked for 29.624ms
+12-13 11:50:48.043  2004  2724 I m.android.phone: IncrementDisableThreadFlip blocked for 42.605ms
+12-13 11:50:48.044  2004  3033 I m.android.phone: IncrementDisableThreadFlip blocked for 43.370ms
+12-13 11:50:48.044   596   596 I AS.AudioService: onSubscriptionsChanged()
+12-13 11:50:48.048  2295  2681 I GeoTZService: (REDACTED) Geofences removed successfully. Reason: %s
+12-13 11:50:48.051  1977  2268 I Finsky  : [42] Updating subscription info and notifying listener, current subscription detail: DataSubscriptionInfo{groupIdLevel1=null, serviceProviderName=[dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs], simCarrierId=-1}, previous subscription detail: DataSubscriptionInfo{groupIdLevel1=null, serviceProviderName=[dCNOmK_nSY-12vHzasLXiswzlGT5UHA7jAGYkvmCuQs], simCarrierId=-1}
+12-13 11:50:48.058  2004  2004 D MultiSimSettingController: onAllSubscriptionsLoaded: mSubInfoInitialized=false
+12-13 11:50:48.058  2004  2004 D MultiSimSettingController: getConvertedPsimSubscriptionId: convertedSubId=-1
+12-13 11:50:48.067  2004  2591 I ImsFeatureBinderRepo: [0] registerForConnectionUpdates, type= RCS, conn= ListenerContainer{cb=com.android.ims.FeatureConnector$1@73678ca}
+12-13 11:50:48.073  2004  2004 D MultiSimSettingController: Carrier config subId 1 is not loaded.
+12-13 11:50:48.073  2004  2004 D MultiSimSettingController: isReadyToReevaluate: subInfoInitialized=true, carrierConfigsLoaded=false, satelliteEnabledOrBeingEnabled=false
+12-13 11:50:48.075  2004  2004 D IntentBroadcaster: Broadcasting and adding intent for rebroadcast: android.intent.action.SIM_STATE_CHANGED READY for phoneId 0
+12-13 11:50:48.086  2165  2665 I BugleRcsEngine: SIM state event delay enabled: attempts 3, maxAttempts 3, delaySeconds 90 MSIM delayseconds 90, effective delay seconds 90 [CONTEXT thread_id=65 ]
+12-13 11:50:48.086  2165  2665 I BugleRcsEngine: reached max delay attempts, do not reschedule  [CONTEXT thread_id=65 ]
+12-13 11:50:48.102  2295  2548 W libbinder.Binder: Binder transaction to com.google.android.gms.phenotype.internal.IPhenotypeService, function: UNKNOWN_FUNCTION_NAME, code: 31, took 1200ms. Data bytes: 416 Reply bytes: 4 Flags: 18
+12-13 11:50:48.106  2295  2295 I GeoTZService: (REDACTED) Removing geofences. Reason: %s
+12-13 11:50:48.110  2295  2566 W libbinder.Binder: Binder transaction to com.google.android.gms.common.internal.IGmsServiceBroker, function: UNKNOWN_FUNCTION_NAME, code: 46, took 1208ms. Data bytes: 512 Reply bytes: 4 Flags: 18
+12-13 11:50:48.136   870   870 D WindowRootViewBinder: Binding root view
+12-13 11:50:48.136   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:48.164   870  1826 I HWUI    : Davey! duration=21195ms; Flags=1, FrameTimelineVsyncId=21121, IntendedVsync=220635819520, Vsync=235885818910, InputEventId=0, HandleInputStart=235894819069, AnimationStart=235894828360, PerformTraversalsStart=236505240236, DrawStart=241796143363, FrameDeadline=220652486186, FrameStartTime=235893763735, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=235885818910, SyncQueued=241797098447, SyncStart=241805658947, IssueDrawCommandsStart=241833091697, SwapBuffers=241834245988, FrameCompleted=241840165072, DequeueBufferDuration=3125, QueueBufferDuration=5097334, GpuCompleted=241835929488, SwapBuffersCompleted=241840165072, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=241834245988, 
+12-13 11:50:48.168  1977  2367 I RequestAddCookies: Cookie store not available in HTTP context
+12-13 11:50:48.170  2295  2554 W libbinder.Binder: Binder transaction to com.google.android.gms.phenotype.internal.IPhenotypeService, function: UNKNOWN_FUNCTION_NAME, code: 31, took 1224ms. Data bytes: 480 Reply bytes: 4 Flags: 18
+12-13 11:50:48.175  2295  2295 D BoundBrokerSvc: onUnbind: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-13 11:50:48.188  2295  2668 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.gms/databases/phenotype.db
+12-13 11:50:48.192  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-13 11:50:48.194  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-13 11:50:48.202   870   870 D WindowRootViewBinder: Launching coroutines that update window root view state
+12-13 11:50:48.248   596   615 I ServiceWatcher: [fused] chose new implementation 10223/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
+12-13 11:50:48.249   596   615 I ServiceWatcher: [network] chose new implementation 10223/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
+12-13 11:50:48.258  2295  2295 D BoundBrokerSvc: onBind: Intent { act=android.intent.action.RESOLVE_INSTANT_APP_PACKAGE xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-13 11:50:48.258  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=android.intent.action.RESOLVE_INSTANT_APP_PACKAGE xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-13 11:50:48.273   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:48.275   596   615 I ServiceWatcher: [GnssAssistanceProxy] chose new implementation 10223/com.google.android.gms/.location.gnssassistance.GnssAssistanceService@1
+12-13 11:50:48.275   596   615 I ServiceWatcher: [HardwareActivityRecognitionProxy] chose new implementation 10223/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
+12-13 11:50:48.276   596   615 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] chose new implementation 10223/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
+12-13 11:50:48.276   596   615 I ServiceWatcher: [GeocoderProxy] chose new implementation 10223/com.google.android.gms/.location.geocode.GeocodeService@2
+12-13 11:50:48.276   596   615 I ServiceWatcher: [TrustManagerService] chose new implementation 10223/com.google.android.gms/.chimera.PersistentInternalBoundBrokerService@-2147483648
+12-13 11:50:48.286  2004  2004 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:48.287  2004  2004 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:48.287  2004  2004 D SatelliteController: getDeviceSatellitePlmnListFromConfigUpdater: return empty list
+12-13 11:50:48.287  2004  2004 D SatelliteController: getCarrierRoamingNtnAllSatellitePlmnSetFromStorage: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.287  2004  2004 D SatelliteController: getAllPlmnList: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.287  2004  2004 D SatelliteController: isDtcSatelliteTechnologySupported: subId=-1, plmn=310260
+12-13 11:50:48.298  2004  2004 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:48.298  2004  2004 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:48.298  2004  2004 D SatelliteController: getDeviceSatellitePlmnListFromConfigUpdater: return empty list
+12-13 11:50:48.298  2004  2004 D SatelliteController: getCarrierRoamingNtnAllSatellitePlmnSetFromStorage: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.298  2004  2004 D SatelliteController: getAllPlmnList: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.298  2004  2004 D SatelliteController: isDtcSatelliteTechnologySupported: the plmn=310260 is not contained in satellite provider
+12-13 11:50:48.298  2004  2004 D NtnCapabilityResolver: isNtn=false
+12-13 11:50:48.298  2004  2004 D NtnCapabilityResolver: isDtcSupported=false
+12-13 11:50:48.298  2004  2004 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:48.298  2004  2004 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:48.298  2004  2004 D SatelliteController: getDeviceSatellitePlmnListFromConfigUpdater: return empty list
+12-13 11:50:48.298  2004  2004 D SatelliteController: getCarrierRoamingNtnAllSatellitePlmnSetFromStorage: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.298  2004  2004 D SatelliteController: getAllPlmnList: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.298  2004  2004 D SatelliteController: isDtcSatelliteTechnologySupported: subId=-1, plmn=310260
+12-13 11:50:48.298  2004  2004 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-13 11:50:48.298  2004  2004 V SatelliteController: satelliteConfigParser is not ready
+12-13 11:50:48.299  2004  2004 D SatelliteController: getDeviceSatellitePlmnListFromConfigUpdater: return empty list
+12-13 11:50:48.299  2004  2004 D SatelliteController: getCarrierRoamingNtnAllSatellitePlmnSetFromStorage: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.299  2004  2004 D SatelliteController: getAllPlmnList: [302723, 44026, 312190, 73029, 44055, 44025, 313210, 23402, 310210, 310830, 53013, 255707, 50511, 771688, 50559]
+12-13 11:50:48.299  2004  2004 D SatelliteController: isDtcSatelliteTechnologySupported: the plmn=310260 is not contained in satellite provider
+12-13 11:50:48.299  2004  2004 D NtnCapabilityResolver: isNtn=false
+12-13 11:50:48.300  2004  2004 D NtnCapabilityResolver: isDtcSupported=false
+12-13 11:50:48.300  2004  2004 D SatelliteController: registerForSatelliteModemStateChanged: add Listeners for ModemState
+12-13 11:50:48.310  2004  2004 E SatelliteController: registerForSatelliteModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:48.310  2004  2004 E SatelliteController: unregisterForModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:48.310  2004  2004 D SatelliteController: unregisterForModemStateChanged: remove Listeners for ModemState
+12-13 11:50:48.312  2295  3038 I GeoTZService: (REDACTED) Geofences removed successfully. Reason: %s
+12-13 11:50:48.313  2295  3038 I GeoTZService: (REDACTED) Geofences removed successfully. Reason: %s
+12-13 11:50:48.317   870   870 D b/445707756: loadDimens in QuickSettingsControllerImpl for display=0 mScrimCornerRadius=84
+12-13 11:50:48.339  2004  2004 D SatelliteController: registerForSatelliteModemStateChanged: add Listeners for ModemState
+12-13 11:50:48.339  2004  2004 E SatelliteController: registerForSatelliteModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:48.339  2004  2004 E SatelliteController: unregisterForModemStateChanged: mSatelliteSessionController is not initialized yet
+12-13 11:50:48.339  2004  2004 D SatelliteController: unregisterForModemStateChanged: remove Listeners for ModemState
+12-13 11:50:48.339  2004  2004 D SatelliteController: isUsingNonTerrestrialNetworkViaCarrier: subId=1 isUsingNtn=false
+12-13 11:50:48.348  3034  3034 I Zygote  : Process 3034 created for com.android.traceur
+12-13 11:50:48.349  3034  3034 I android.traceur: Using generational CollectorTypeCMC GC.
+12-13 11:50:48.354  2295  2295 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-13 11:50:48.355  2295  2295 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-13 11:50:48.362  3034  3034 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-13 11:50:48.372  2791  2816 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:4911
+12-13 11:50:48.374  2295  2639 I GeoTZService: (REDACTED) Geofences removed successfully. Reason: %s
+12-13 11:50:48.382  2164  2164 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-13 11:50:48.388  2791  2816 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, version >= 4911
+12-13 11:50:48.388  2791  2816 W System  : ClassLoader referenced unknown path: 
+12-13 11:50:48.388  2791  2816 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~SBwScPICHRCSXlRHI5zDSg==/com.google.android.gms-ff0aCuldg-IYgzClucu__g==/lib/arm64:/data/app/~~SBwScPICHRCSXlRHI5zDSg==/com.google.android.gms-ff0aCuldg-IYgzClucu__g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-13 11:50:48.427  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@6f3f09d in: DESTROYED
+12-13 11:50:48.427  2164  2164 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-13 11:50:48.437  2295  2295 D WearableService: Creating wearable service asynchronously.
+12-13 11:50:48.444   870   870 W ConstraintSet: Unknown attribute 0x39   0
+12-13 11:50:48.494   870   870 W ConstraintSet: Unknown attribute 0x39   0
+12-13 11:50:48.494   870   870 W ConstraintSet: Unknown attribute 0x39   0
+12-13 11:50:48.499  1977  2856 I Finsky  : [109] GL extensions fetched successfully.
+12-13 11:50:48.499  2164  2164 D ViewRootImpl: Skipping stats log for color mode
+12-13 11:50:48.516  3034  3034 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-13 11:50:48.516  3034  3034 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-13 11:50:48.520  1003  1003 D RecentsView: onTaskRemoved: 23, not handling task stack changes
+12-13 11:50:48.520  1003  1003 D RecentsView: onTaskRemoved: 23, not handling task stack changes
+12-13 11:50:48.525  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:50:48.531   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:50:48.601  2295  2543 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-13 11:50:48.605  2295  2548 D WearableService: onGetService: waiting for onCreate to be completed.
+12-13 11:50:48.610  2004  2068 W m.android.phone: Suspending all threads took: 92.953ms
+12-13 11:50:48.623  2791  2816 W id.gms.unstable: Suspending all threads took: 23.746ms
+12-13 11:50:48.628  2164  2469 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@7d2b429]
+12-13 11:50:48.638  2295  2543 I WearableService: Wearable Services not starting. Wear is not available on this device: MISSING_COMPANION_APP
+12-13 11:50:48.641  2164  2469 I TestRunner: finished: allRingAndRevealCombinationsWorkAndRevealSlotsDoNotOverlap(com.rotarylauncher.DialRingAndRevealTest)

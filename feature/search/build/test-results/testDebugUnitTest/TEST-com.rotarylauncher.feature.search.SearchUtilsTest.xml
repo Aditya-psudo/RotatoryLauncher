@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rotarylauncher.feature.search.SearchUtilsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-13T06:14:55.297Z" hostname="Adityas-MacBook-Air-2.local" time="0.101">
+  <properties/>
+  <testcase name="angular hit test forgives thumb drift toward center and skips empty buckets" classname="com.rotarylauncher.feature.search.SearchUtilsTest" time="0.055"/>
+  <testcase name="alphabet ring adaptive layout switches to outer ring above 30 buckets" classname="com.rotarylauncher.feature.search.SearchUtilsTest" time="0.02"/>
+  <testcase name="fuzzyScore ranks prefix higher than subsequence" classname="com.rotarylauncher.feature.search.SearchUtilsTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

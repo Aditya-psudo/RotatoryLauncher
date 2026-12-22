@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.rotarylauncher.feature.settings.SettingsViewModel
+-keep,allowobfuscation,allowshrinking class com.rotarylauncher.feature.settings.SettingsViewModel

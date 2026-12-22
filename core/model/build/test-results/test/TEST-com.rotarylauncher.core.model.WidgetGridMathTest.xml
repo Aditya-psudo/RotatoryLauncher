@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rotarylauncher.core.model.WidgetGridMathTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-13T06:13:57.283Z" hostname="Adityas-MacBook-Air-2.local" time="0.005">
+  <properties/>
+  <testcase name="findFirstAvailableSlot fills row and wraps without overlap" classname="com.rotarylauncher.core.model.WidgetGridMathTest" time="0.002"/>
+  <testcase name="computeSizeConstraints and tryResize respect minWidth minResizeWidth and resizeMode" classname="com.rotarylauncher.core.model.WidgetGridMathTest" time="0.001"/>
+  <testcase name="constants enforce 4 columns and 12 widget cap" classname="com.rotarylauncher.core.model.WidgetGridMathTest" time="0.001"/>
+  <testcase name="canPlace and tryMove prevent overlap and out of bounds" classname="com.rotarylauncher.core.model.WidgetGridMathTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

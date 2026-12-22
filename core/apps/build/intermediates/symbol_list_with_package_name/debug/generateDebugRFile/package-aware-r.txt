@@ -1,0 +1,1 @@
+com.rotarylauncher.core.apps

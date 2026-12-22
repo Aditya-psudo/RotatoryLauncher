@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rotarylauncher.feature.home.DefaultHomeCoordinatorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-13T06:14:46.212Z" hostname="Adityas-MacBook-Air-2.local" time="0.342">
+  <properties/>
+  <testcase name="onHomePressed dismisses overlays and emits reset event" classname="com.rotarylauncher.feature.home.DefaultHomeCoordinatorTest" time="0.329"/>
+  <testcase name="higher priority overlay replaces lower priority overlay" classname="com.rotarylauncher.feature.home.DefaultHomeCoordinatorTest" time="0.001"/>
+  <testcase name="overlay priority prevents lower priority overlay from replacing higher priority" classname="com.rotarylauncher.feature.home.DefaultHomeCoordinatorTest" time="0.001"/>
+  <testcase name="split ratio clamps within blueprint bounds" classname="com.rotarylauncher.feature.home.DefaultHomeCoordinatorTest" time="0.0"/>
+  <testcase name="dismissTopOverlay returns true when overlay active and false when none" classname="com.rotarylauncher.feature.home.DefaultHomeCoordinatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

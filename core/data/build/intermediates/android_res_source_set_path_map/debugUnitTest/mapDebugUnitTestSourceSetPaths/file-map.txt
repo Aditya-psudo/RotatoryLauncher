@@ -1,0 +1,4 @@
+com.rotarylauncher.core.data.test.data-mergeDebugUnitTestResources-0 /Users/adityasingh/Downloads/RotaryLauncher/core/data/build/intermediates/incremental/debugUnitTest/mergeDebugUnitTestResources/merged.dir
+com.rotarylauncher.core.data.test.data-mergeDebugUnitTestResources-1 /Users/adityasingh/Downloads/RotaryLauncher/core/data/build/intermediates/incremental/debugUnitTest/mergeDebugUnitTestResources/stripped.dir
+com.rotarylauncher.core.data.test.data-debugUnitTest-2 /Users/adityasingh/Downloads/RotaryLauncher/core/data/build/intermediates/merged_res/debugUnitTest/mergeDebugUnitTestResources
+gradleHome-0 /Users/adityasingh/.gradle

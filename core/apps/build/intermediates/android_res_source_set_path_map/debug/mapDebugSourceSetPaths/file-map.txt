@@ -1,0 +1,9 @@
+com.rotarylauncher.core.apps-pngs-0 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/build/generated/res/pngs/debug
+com.rotarylauncher.core.apps-updated_navigation_xml-1 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/build/generated/updated_navigation_xml/debug
+com.rotarylauncher.core.apps-mergeDebugResources-2 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.rotarylauncher.core.apps-mergeDebugResources-3 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.rotarylauncher.core.apps-debug-4 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/build/intermediates/merged_res/debug/mergeDebugResources
+com.rotarylauncher.core.apps-debug-5 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/build/intermediates/packaged_res/debug/packageDebugResources
+com.rotarylauncher.core.apps-debug-6 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/src/debug/res
+com.rotarylauncher.core.apps-main-7 /Users/adityasingh/Downloads/RotaryLauncher/core/apps/src/main/res
+gradleHome-0 /Users/adityasingh/.gradle

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.rotarylauncher.app-debug-41:/xml_backup_rules.xml.flat",
+        "source": "com.rotarylauncher.app-main-43:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.rotarylauncher.app-debug-41:/xml_rotary_accessibility_service.xml.flat",
+        "source": "com.rotarylauncher.app-main-43:/xml/rotary_accessibility_service.xml"
+    },
+    {
+        "merged": "com.rotarylauncher.app-debug-41:/xml_data_extraction_rules.xml.flat",
+        "source": "com.rotarylauncher.app-main-43:/xml/data_extraction_rules.xml"
+    }
+]

@@ -1,0 +1,225 @@
+12-13 11:52:27.622  2164  2469 I TestRunner: started: maxWidgetCapDisplaysLimitMessage(com.rotarylauncher.WidgetsPageTest)
+12-13 11:52:27.669  2794  4295 I Finsky:background: [135] DS: request_id=68 generated with shared preferences
+12-13 11:52:27.669  2794  4295 I Finsky:background: [135] DS: enqueue(request_id=68, files_to_download=[com.google.android.apps.accessibility.voiceaccess.apk(size:5120449)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY
+12-13 11:52:27.669  2794  4295 I Finsky:background: [135] DS: request_id=69 generated with shared preferences
+12-13 11:52:27.669  2794  4295 I Finsky:background: [135] DS: enqueue(request_id=69, files_to_download=[voiceaccess_deepclu_feature_module(size:4669681)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY
+12-13 11:52:27.680  2165  2676 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-13 11:52:27.696  2794  2997 I Finsky:background: [54] DSC: enqueue()
+12-13 11:52:27.698  2164  2469 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@df12c15]
+12-13 11:52:27.733  3273  3447 W JobInfo : Requested important-while-foreground flag for job92 is ignored and takes no effect
+12-13 11:52:27.753  2126  2199 W chbox:googleapp: Couldn't lock the profile file /data/misc/profiles/cur/0/com.google.android.googlequicksearchbox/primary.prof: Failed to lock file '/data/misc/profiles/cur/0/com.google.android.googlequicksearchbox/primary.prof': Try again
+12-13 11:52:27.785  3273  3455 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:71 REST supported Pixel device [CONTEXT ratelimit_period="1 MINUTES" skipped=613 ]
+12-13 11:52:27.796  2164  2469 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-13 11:52:27.806  4242  4242 I PrivateInferenceConfigR: computeConfig: isEvt: false, isUserDebug: false
+12-13 11:52:27.823  2794  4295 I Finsky:background: [135] DS: request_id=70 generated with shared preferences
+12-13 11:52:27.823  2794  4295 I Finsky:background: [135] DS: enqueue(request_id=70, files_to_download=[voiceaccess_deepclu_feature_module.config.arm64_v8a(size:1720905)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY
+12-13 11:52:27.862  2126  2199 W chbox:googleapp: Could not forcefully load profile /data/misc/profiles/cur/0/com.google.android.googlequicksearchbox/primary.prof
+12-13 11:52:27.867  1003  1052 D RecentTasksList: getTasks - loadTasksInBackground: 78
+12-13 11:52:27.867  1003  1003 D RecentTasksList: getTasks - updating mResultsUi: 78
+12-13 11:52:27.873   596   693 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@5abb442a does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-13 11:52:27.876  2794  2986 I Finsky:background: [51] DSC: enqueue()
+12-13 11:52:27.878  2794  2997 I Finsky:background: [54] DSC: enqueue()
+12-13 11:52:27.913  1003  1003 D RecentsView: onTaskDisplayChanged: 34, new displayId = 0
+12-13 11:52:27.915  1977  1977 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.webview, isid:xfLzKIPcQvO9ScQjWmH98g] state:DOWNLOADING, [Package:com.google.android.verifier, isid:DVptRTTfQJiSRJ1Vbj-Luw] state:INSTALLING, [Package:com.google.android.tts, isid:mVO3WrfbTOaN-WEyXEDAyQ] state:DOWNLOAD_PENDING]
+12-13 11:52:27.937   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:27.937   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:27.982  2794  4295 I Finsky:background: [135] DS: enqueue with parallel downloads (request_id=66,groupId=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg)
+12-13 11:52:27.983  2794  4295 I Finsky:background: [135] DS::CD: download(66)
+12-13 11:52:28.007  2794  4295 I Finsky:background: [135] DS: request_id=71 generated with shared preferences
+12-13 11:52:28.009  2794  4295 I Finsky:background: [135] DS: enqueue(request_id=71, files_to_download=[voiceaccess_icon_native_feature_module.config.arm64_v8a(size:8288653)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY
+12-13 11:52:28.038   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:28.038   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:28.054  1003  1003 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] -[]
+12-13 11:52:28.055  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <66:QUEUED with WAITING_FOR_START:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.055  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:28.055  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:28.055  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:28.055  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <66:QUEUED with WAITING_FOR_START:0%[0%]>
+12-13 11:52:28.055  2794  4295 I Finsky:background: [135] DS::ISM: Starting invisible download job
+12-13 11:52:28.056  1003  1003 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed] -[state_user_active]
+12-13 11:52:28.057  1003  1003 D BaseActivity: Launcher flags updated: [state_started] -[state_resumed|state_deferred_resumed]
+12-13 11:52:28.063  2794  4295 I Finsky:background: [135] SCH: Received scheduling request: Id: 40-9998, Constraints: [{ L: 0, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-13 11:52:28.092  2794  4295 I Finsky:background: [135] DS: request_id=72 generated with shared preferences
+12-13 11:52:28.107  1003  1052 D RecentTasksList: getTasks - loadTasksInBackground: 79
+12-13 11:52:28.107   447   516 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb400007afdc2d8b0) with descriptor: '(not cached)'
+12-13 11:52:28.119  1977  2350 I Finsky  : [54] App not installed com.android.hardware.power
+12-13 11:52:28.119  1977  2350 W Finsky  : [54] Frosting: Failed to get Frosting Creation Time for com.android.hardware.power. Error: com.android.hardware.power
+12-13 11:52:28.119   870   920 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-13 11:52:28.140  2794  4295 I Finsky:background: [135] DS: enqueue(request_id=72, files_to_download=[voiceaccess_icon_native_feature_module(size:7638602)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY
+12-13 11:52:28.140  2794  4295 I Finsky:background: [135] DS: enqueue with parallel downloads (request_id=67,groupId=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg)
+12-13 11:52:28.140  2794  4295 I Finsky:background: [135] DS::CD: download(67)
+12-13 11:52:28.145  2794  2986 I Finsky:background: [51] RM: new request resource_request=570466a2-02b1-42d5-b7c0-6e2fb264d569 request_id=66 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=config.arm64_v8a isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.155  2794  3129 I Finsky:background: [60] IV2: installer unavailable to accept com.google.android.apps.youtube.music. Current active installs : 
+12-13 11:52:28.155  2794  3129 I Finsky:background: com.google.android.verifier: installId: 8 isid: DVptRTTfQJiSRJ1Vbj-Luw requested 0 min ago
+12-13 11:52:28.155  2794  3129 I Finsky:background: com.google.android.apps.accessibility.voiceaccess: installId: 13 isid: 6rkxzwAeTemfOiFG5j98Zg requested 0 min ago
+12-13 11:52:28.155  2794  3129 W Finsky:background: [60] IV2: cannot process install request now for [Package:com.google.android.apps.youtube.music, isid:EQu4qEZ_REaBSzzfTT9rng] with status code 1136
+12-13 11:52:28.155  2794  2980 I Finsky:background: [49] IQ: start evaluating install requests.
+12-13 11:52:28.171   478  4148 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-13 11:52:28.182  2794  2956 I Finsky:background: [44] WM::SCH: Logging work initialize for 40-9998
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <66:RUNNING:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DS: Received onProgress request_id=66
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] RM: receive resource status onProgress download_request_id=66, pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=config.arm64_v8a reason=auto_update isid=6rkxzwAeTemfOiFG5j98Zg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 0/854110
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <66:RUNNING:0%[0%]>
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <67:QUEUED with WAITING_FOR_START:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:28.199  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <67:QUEUED with WAITING_FOR_START:0%[0%]>
+12-13 11:52:28.230   478  4148 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-13 11:52:28.238  2794  2997 I Finsky:background: [54] RM: getStatus resource_request=570466a2-02b1-42d5-b7c0-6e2fb264d569 request_id=66 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=config.arm64_v8a isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.238  2794  2997 I Finsky:background: [54] DSC: reviveDownload(66)
+12-13 11:52:28.239  2794  2997 I Finsky:background: [54] RM: getStatus resource_request=570466a2-02b1-42d5-b7c0-6e2fb264d569 request_id=66 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=config.arm64_v8a isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.239  2794  2997 I Finsky:background: [54] DSC: reviveDownload(66)
+12-13 11:52:28.239  2794  2997 I Finsky:background: [54] DS: reviveDownload(request_id=66)
+12-13 11:52:28.239  2794  2997 I Finsky:background: [54] DS: reviveDownload(request_id=66)
+12-13 11:52:28.239  2794  2986 I Finsky:background: [51] RM: new request resource_request=dc995753-ecb0-430f-b828-304da201cb17 request_id=67 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.dm isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.250  2794  3002 I Finsky:background: [55] SCH: Scheduling phonesky job Id: 40-9998, CT: 1797142948063, Constraints: [{ L: 0, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }, { L: 0, D: 0, C: CHARGING_NONE, I: IDLE_NONE, N: NET_NONE, B: BATTERY_ANY }]
+12-13 11:52:28.250  2794  3002 I Finsky:background: [55] SCH: Scheduling system job 10185 to resume after 0 ms
+12-13 11:52:28.255  2794  2989 I Finsky:background: [52] SCH: Resuming system job 10185 from hub.
+12-13 11:52:28.255  2794  4295 I Finsky:background: [135] DS::CD: Using Cronet.
+12-13 11:52:28.260  2794  2989 I Finsky:background: [52] SCH: Scheduling 0 system job(s)
+12-13 11:52:28.264  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:52:28.264  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:52:28.264  1003  1003 D RecentTasksList: getTasks - updating mResultsUi: 79
+12-13 11:52:28.265  1003  1003 D RecentsView: dismissTask: 32
+12-13 11:52:28.267  2794  3408 I Finsky:background: [67] SCH: Satisfied jobs for 10185 are: 3-31, 3-33, 3-34, 40-9998
+12-13 11:52:28.274  2794  4295 I Finsky:background: [135] DS: enqueue with parallel downloads (request_id=68,groupId=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg)
+12-13 11:52:28.274  2794  4295 I Finsky:background: [135] DS::CD: download(68)
+12-13 11:52:28.274  2794  4295 I Finsky:background: [135] DS: enqueue with parallel downloads (request_id=69,groupId=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg)
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DS::CD: download(69)
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <67:RUNNING:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DS: Received onProgress request_id=67
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] RM: receive resource status onProgress download_request_id=67, pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.dm reason=auto_update isid=6rkxzwAeTemfOiFG5j98Zg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 0/88166
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <67:RUNNING:0%[0%]>
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DS: Current runningDownloadsCount: 0, queuedCount: 1
+12-13 11:52:28.275  2794  4295 I Finsky:background: [135] DS: Incremented runningDownloadsCount to: 1
+12-13 11:52:28.275  2794  4299 I Finsky:background: [137] SCH: Job 40-9998 starting
+12-13 11:52:28.275  2794  2794 I Finsky:background: [2] WM::SCH: Logging work start for 40-9998
+12-13 11:52:28.275  2794  2794 I Finsky:background: [2] DS::IRJ: Running InvisibleRunJob
+12-13 11:52:28.300  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <68:QUEUED with WAITING_FOR_START:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.300  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:28.300  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:28.300  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:28.300  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <68:QUEUED with WAITING_FOR_START:0%[0%]>
+12-13 11:52:28.307   596   693 W InputChannel-JNI: Channel already disposed.
+12-13 11:52:28.309  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <69:QUEUED with WAITING_FOR_START:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.309  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:28.309  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:28.309  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:28.309  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <69:QUEUED with WAITING_FOR_START:0%[0%]>
+12-13 11:52:28.309  2794  4295 I Finsky:background: [135] DS::CD: Using Cronet.
+12-13 11:52:28.318  2794  2997 I Finsky:background: [54] RM: new request resource_request=8204aee4-c012-416d-95c6-9f17277bb96a request_id=68 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.apk isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.319  2794  2997 I Finsky:background: [54] RM: new request resource_request=1375ff38-d4f7-4df7-8fae-373785e9d162 request_id=69 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=voiceaccess_deepclu_feature_module isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.332  2794  2986 I Finsky:background: [51] RM: getStatus resource_request=dc995753-ecb0-430f-b828-304da201cb17 request_id=67 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.dm isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.332  2794  2986 I Finsky:background: [51] DSC: reviveDownload(67)
+12-13 11:52:28.333  2794  2986 I Finsky:background: [51] DS: reviveDownload(request_id=67)
+12-13 11:52:28.343  2794  2980 I Finsky:background: [49] IQ: There are 16 installs pending for job 31: [com.google.android.youtube, com.google.android.googlequicksearchbox, com.google.android.apps.messaging, com.google.android.apps.safetyhub, com.google.android.deskclock, com.google.android.gm, com.google.android.dialer, com.google.android.apps.bard, com.google.android.apps.docs, com.google.android.apps.maps, com.google.android.contacts, com.android.chrome, com.google.android.calendar, com.google.android.accessibility.switchaccess, com.google.android.apps.youtube.music, com.google.android.inputmethod.latin]
+12-13 11:52:28.375  2794  4295 I Finsky:background: [135] DS: Current runningDownloadsCount: 1, queuedCount: 1
+12-13 11:52:28.376  2794  4295 I Finsky:background: [135] DS: Incremented runningDownloadsCount to: 2
+12-13 11:52:28.377  2794  4295 I Finsky:background: [135] DS: DS: onReviveDownload(request_id=66, files_to_download=[config.arm64_v8a(size:854110)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=0, total_bytes=854110, retry[count=0, next_retry=n/a])
+12-13 11:52:28.377  2794  4295 I Finsky:background: [135] DS: DS: onReviveDownload(request_id=66, files_to_download=[config.arm64_v8a(size:854110)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=0, total_bytes=854110, retry[count=0, next_retry=n/a])
+12-13 11:52:28.377  2794  4295 I Finsky:background: [135] DS: DS: onReviveDownload(request_id=67, files_to_download=[com.google.android.apps.accessibility.voiceaccess.dm(size:88166)], context[group_id=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg], display_data[invisible=true, title=Voice Access], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=0, total_bytes=88166, retry[count=0, next_retry=n/a])
+12-13 11:52:28.452   870   974 I Surface : Creating surface for consumer unnamed-870-13 with slotExpansion=1 for 64 slots
+12-13 11:52:28.453   870   974 I Surface : Creating surface for consumer VRI[rotarylauncher]#13(BLAST Consumer)13 with slotExpansion=1 for 64 slots
+12-13 11:52:28.454  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:52:28.578  4263  4263 W dex2oat64: Compilation of android.view.MotionEvent bnk.a() took 128.588ms
+12-13 11:52:28.590  3957  3984 W FirebaseInstanceId: Token retrieval failed: SERVICE_NOT_AVAILABLE. Will retry token retrieval
+12-13 11:52:28.631  2794  3676 I Finsky:background: [108] CronetDownloader: onRedirectReceived
+12-13 11:52:28.639  1003  1003 D TaskThumbnailView: [TaskThumbnailView@5970924] taskId: null - uiState changed from: SnapshotSplash(snapshot=Snapshot(bitmap=android.graphics.Bitmap@d755d26, thumbnailRotation=0, backgroundColor=-13619152), splash=com.android.launcher3.icons.FastBitmapDrawable@ed7ff98) to: Uninitialized
+12-13 11:52:28.742  1003  1003 D TaskViewModel: unbind com.android.quickstep.recents.ui.viewmodel.TaskViewModel@b039d9b
+12-13 11:52:28.751  1003  1003 D OverviewActionsView: updateForGroupedTask() called with: isGroupedTask = [false], canSaveAppPair = [false]
+12-13 11:52:28.751  1003  1003 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-13 11:52:28.752  1003  1003 D TasksRepository: updateTaskRequests to: [33], removed: [32], added: []
+12-13 11:52:28.752  1003  1003 I TasksRepository: removeTasks: [32]
+12-13 11:52:28.766  1003  1003 D OverviewActionsView: updateForGroupedTask() called with: isGroupedTask = [false], canSaveAppPair = [false]
+12-13 11:52:28.766  1003  1003 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-13 11:52:28.766  1003  1003 D OverviewActionsView: updateForGroupedTask() called with: isGroupedTask = [false], canSaveAppPair = [false]
+12-13 11:52:28.766  1003  1003 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-13 11:52:28.787  2794  2794 I Finsky:background: [2] RF: onProgress request_id=66, pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=config.arm64_v8a isid=6rkxzwAeTemfOiFG5j98Zg artifact_bytes=0/854110 pkg_bytes=0/28380566
+12-13 11:52:28.791  2794  4295 I Finsky:background: [135] DS: enqueue with parallel downloads (request_id=70,groupId=com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg)
+12-13 11:52:28.791  2794  4295 I Finsky:background: [135] DS::CD: download(70)
+12-13 11:52:28.791  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <70:QUEUED with WAITING_FOR_START:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:28.791  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:28.791  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:28.791  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:28.791  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <70:QUEUED with WAITING_FOR_START:0%[0%]>
+12-13 11:52:28.925  4242  4242 I PrivateComputeServicesApplication: PrivateComputeServicesApplication#onCreate
+12-13 11:52:28.958  2794  3676 I Finsky:background: [108] CronetDownloader: onRedirectReceived
+12-13 11:52:28.969   596   764 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-13 11:52:29.051  4242  4242 I PcsFcInit: Calling BrellaInit for PCS.
+12-13 11:52:29.083   870   974 I Choreographer: Skipped 44 frames!  The application may be doing too much work on its main thread.
+12-13 11:52:29.122   870  1821 I HWUI    : Davey! duration=879ms; Flags=1, FrameTimelineVsyncId=32109, IntendedVsync=341835820725, Vsync=342035820705, InputEventId=0, HandleInputStart=342050111536, AnimationStart=342050113744, PerformTraversalsStart=342050156661, DrawStart=342513483786, FrameDeadline=341852487391, FrameStartTime=342050044953, FrameInterval=16666665, WorkloadTarget=16666666, AnimationTime=342035820705, SyncQueued=342513806411, SyncStart=342585395120, IssueDrawCommandsStart=342606808911, SwapBuffers=342700294828, FrameCompleted=342786468161, DequeueBufferDuration=9125, QueueBufferDuration=80949708, GpuCompleted=342736242745, SwapBuffersCompleted=342786468161, DisplayPresentTime=0, CommandSubmissionCompleted=342700294828, 
+12-13 11:52:29.195  4263  4263 W dex2oat64: Compilation of java.lang.Object bqs.a() took 101.572ms
+12-13 11:52:29.305   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:29.305   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:29.369   596   611 W libbinder.Binder: Binder transaction to android.content.pm.IPackageManager, function: UNKNOWN_FUNCTION_NAME, code: 30, took 1075ms. Data bytes: 260 Reply bytes: 12 Flags: 18
+12-13 11:52:29.402   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:29.402   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:29.498  1003  1003 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-13 11:52:29.520   596  1475 W ApplicationInfo: Large ApplicationInfo parcel: size=19060 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-13 11:52:29.527   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:29.527   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:29.740  2794  2794 I Finsky:background: [2] Updated time lastBroadcast=2026-12-13T06:22:24.721Z current=2026-12-13T06:22:29.740Z
+12-13 11:52:29.743  2794  2794 I Finsky:background: [2] bytesCompleted/bytesTotal/ratio = 0 / 28380566 / 0.000000
+12-13 11:52:29.743  2794  2794 I Finsky:background: [2] RF: onProgress request_id=67, pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.dm isid=6rkxzwAeTemfOiFG5j98Zg artifact_bytes=0/88166 pkg_bytes=0/28380566
+12-13 11:52:29.856  4263  4263 W dex2oat64: Compilation of java.lang.Object bsr.get(int) took 278.722ms
+12-13 11:52:29.975  4263  4263 W dex2oat64: Compilation of boolean bsr.removeIf(java.util.function.Predicate) took 112.591ms
+12-13 11:52:30.148   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:30.166  1003  1003 D VRI[RecentsActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-13 11:52:30.167   870  1196 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@9a2be12
+12-13 11:52:30.174  2794  4295 I Finsky:background: [135] DSC::L: Update all listeners for download <68:RUNNING:0%[0%]> in group com.google.android.apps.accessibility.voiceaccess:6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:30.174   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:30.176  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::atel@f0ed83c for download
+12-13 11:52:30.176  2794  4295 I Finsky:background: [135] DS: Received onProgress request_id=68
+12-13 11:52:30.176  2794  4295 I Finsky:background: [135] RM: receive resource status onProgress download_request_id=68, pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.apk reason=auto_update isid=6rkxzwAeTemfOiFG5j98Zg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 0/5120449
+12-13 11:52:30.177  2794  4295 I Finsky:background: [135] DSC::L: Updating listener xpj@e8dd795 for download
+12-13 11:52:30.177  2794  4295 I Finsky:background: [135] DSC::L: Updating listener DownloadServiceManagerListener::uym@fc30f7f for download
+12-13 11:52:30.177  2794  4295 I Finsky:background: [135] DS::IDC: updateWith: <68:RUNNING:0%[0%]>
+12-13 11:52:30.177  2794  4295 I Finsky:background: [135] DS::CD: Using Cronet.
+12-13 11:52:30.177  2794  4295 I Finsky:background: [135] DS: Current runningDownloadsCount: 2, queuedCount: 1
+12-13 11:52:30.177  2794  4295 I Finsky:background: [135] DS: Incremented runningDownloadsCount to: 3
+12-13 11:52:30.181  1003  1003 D RecentsView: updateTaskStackListenerState: false
+12-13 11:52:30.274   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:30.305  2759  2972 W ewcv    : (REDACTED) exceeded timeout: %s
+12-13 11:52:30.305  2759  2972 W ewcv    : figo: Timed out (timeout delayed by 14580 ms after scheduled time): fifj@ccbed03[status=PENDING, info=[delegate=[fifj@85d0480[status=PENDING, info=[delegate=[ficv@1fa1ab9[status=PENDING, info=[inputFuture=[ficv@fb7eefe[status=PENDING, setFuture=[fiej@296565f[status=PENDING, info=[futures=[ficw@4cde8ac[status=PENDING, info=[inputFuture=[fiej@998a975[status=PENDING, info=[futures=[figs@f1ffd0a[status=PENDING, setFuture=[ficw@f73f97b[status=PENDING, info=[inputFuture=[ficw@a86e398[status=PENDING, info=[inputFuture=[hkc@45767f1[status=PENDING, info=[tag=[kotlin.Unit]]]], function=[propagating=[ewia@48dfd6]]]]], function=[ewig@8beb257]]]]], fiej@9d2a144[status=SUCCESS, result=[null]]]]]], function=[propagating=[expw@a69922d]]]], ficw@54b2362[status=PENDING, info=[inputFuture=[fiej@5921cf3[status=PENDING, info=[futures=[figs@afa8db0[status=PENDING, setFuture=[ficw@9fa2429[status=PENDING, info=[inputFuture=[ficw@73c13ae[status=PENDING, info=[inputFuture=[hkc@927954f[status=PENDING, info=[tag=[kotlin.Unit]]]], function=[propagating=[ewia@f72d4dc]]]]], function=[ewig@ee7d9e5]]]]], fiej@939bcba[status=SUCCESS, result=[null]]]]]], function=[propagating=[expw@6f2376b]]]], ficw@9c662c8[status=PENDING, info=[inputFuture=[fiej@a412f61[status=PENDING, info=[futures=[figs@36ea86[status=PENDING, setFuture=[ficw@c7adf47[status=PENDING, info=[inputFuture=[ficw@842e374[status=PENDING, info=[inputFuture=[hkc@580609d[status=PENDING, info=[tag=[kotlin.Unit]]]], function=[propagating=[ewia@b872912]]]]], function=[ewig@cfc28e3]]]]], fiej@e64c2e0[status=SUCCESS, result=[null]]]]]], function=[propagating=[expw@d876999]]]], ficw@a2ac45e[status=PENDING, info=[inputFuture=[fiej@abe703f[status=PENDING, info=[futures=[figs@9032d0c[status=PENDING, setFuture=[ficw@15c0655[status=PENDING, info=[inputFuture=[ficw@8dac86a[status=PENDING, info=[inputFuture=[hkc@a33d15b[status=PENDING, info=[tag=[kotlin.Unit]]]], function=[propagating=[ewia@93c0df8]]]]], function=[ewig@a3b2d1]]]]], fiej@4d50136[status=SUCCESS, result=[null]]]]]], function=[propagating=[expw@ad42837]]]], ficw@22011a4[status=PENDING, info=[inputFuture=[fiej@5dfab0d[status=PENDING, info=[futures=[figs@f67fac2[status=PENDING, setFuture=[ficw@1b910d3[status=PENDING, info=[inputFuture=[ficw@51ea410[status=PENDING, info=[inputFuture=[hkc@868eb09[status=PENDING, info=[tag=[kotlin.Unit]]]], function=[propagating=[ewia@e3f010e]]]]], function=[ewig@1f9e72f]]]]], fiej@931f13c[status=SUCCESS, result=[null]]]]]], function=[propagating=[expw@22c2ec5]]]], ficv@46e201a[status=PENDING, info=[inputFuture=[ficw@ec7c74b[status=PENDING, info=[inputFuture=[hkc@8cae528[status=PENDING, info=[tag=[loadStatusFuture]]]], function=[ewif@525f241]]]], function=[propagating=[expn@3e23e6]]]]]]]]]], function=[propagating=[exow@f38fa1f]]]]]]]]]]
+12-13 11:52:30.305  2759  2972 W ewcv    : 	at tk_trace.NoAccountWorkerFactory startWork()(Unknown Source:0)
+12-13 11:52:30.305  2759  2972 W ewcv    : 	at tk_trace.com.google.apps.tiktok.sync.impl.workmanager.SyncPeriodicWorker startWork()(Unknown Source:0)
+12-13 11:52:30.305  2759  2972 W ewcv    : 	at tk_trace.com.google.apps.tiktok.sync.impl.workmanager.SyncPeriodicWorker startWork()(Unknown Source:0)
+12-13 11:52:30.305  2759  2972 W ewcv    : 	at tk_trace.WorkManager:TikTokListenableWorker startWork(Unknown Source:0)
+12-13 11:52:30.305  2759  2972 W ewcv    : 	Suppressed: exxz: 
+12-13 11:52:30.305  2759  2972 W ewcv    : 		at tk_trace.NoAccountWorkerFactory startWork()(unfinished)(Unknown Source:0)
+12-13 11:52:30.365  2794  2794 I Finsky:background: [2] RF: Preventing total bytes update to listeners
+12-13 11:52:30.370  2794  2986 I Finsky:background: [51] RM: new request resource_request=09c14382-fc07-435d-9169-a4020dbfdbbe request_id=70 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=voiceaccess_deepclu_feature_module.config.arm64_v8a isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:30.381   447   518 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-13 11:52:30.384  2794  3129 I Finsky:background: [60] IV2: onTaskProgress com.google.android.apps.accessibility.voiceaccess[iid:13] [isid:6rkxzwAeTemfOiFG5j98Zg] status:RESOURCE_FETCH_PROGRESS, size: 0/28380566
+12-13 11:52:30.385  2164  2195 W .rotarylauncher: Suspending all threads took: 644.159ms
+12-13 11:52:30.390  2164  2213 W libbinder.Binder: Binder transaction to android.app.IApplicationThread, function: UNKNOWN_FUNCTION_NAME, code: 55, took 2166ms. Data bytes: 3724 Reply bytes: 0 Flags: 17
+12-13 11:52:30.442  3273  4096 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-13 11:52:30.448  2797  4035 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-13 11:52:30.452  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@2f16ef in: PRE_ON_CREATE
+12-13 11:52:30.454  2164  2164 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-13 11:52:30.469  2794  2986 I Finsky:background: [51] RM: getStatus resource_request=dc995753-ecb0-430f-b828-304da201cb17 request_id=67 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.dm isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:30.469  2794  2986 I Finsky:background: [51] DSC: reviveDownload(67)
+12-13 11:52:30.470  2794  2986 I Finsky:background: [51] RM: getStatus resource_request=8204aee4-c012-416d-95c6-9f17277bb96a request_id=68 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.apk isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:30.470  2794  2986 I Finsky:background: [51] DSC: reviveDownload(68)
+12-13 11:52:30.474  2794  2997 I Finsky:background: [54] RM: getStatus resource_request=8204aee4-c012-416d-95c6-9f17277bb96a request_id=68 pkg_id=com.google.android.apps.accessibility.voiceaccess artifact_id=com.google.android.apps.accessibility.voiceaccess.apk isid=6rkxzwAeTemfOiFG5j98Zg
+12-13 11:52:30.474  2794  2997 I Finsky:background: [54] DSC: reviveDownload(68)
+12-13 11:52:30.476  2759  3113 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-13 11:52:30.477  2794  2986 I Finsky:background: [51] DS: reviveDownload(request_id=67)
+12-13 11:52:30.477  2794  2986 I Finsky:background: [51] DS: reviveDownload(request_id=68)
+12-13 11:52:30.477  2794  2997 I Finsky:background: [54] DS: reviveDownload(request_id=68)
+12-13 11:52:30.480  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@2f16ef in: CREATED
+12-13 11:52:30.480  2164  2164 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@2f16ef
+12-13 11:52:30.487  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@2f16ef in: STARTED
+12-13 11:52:30.487  2164  2164 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@2f16ef
+12-13 11:52:30.494  2164  2164 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@2f16ef in: RESUMED
+12-13 11:52:30.494  2164  2164 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@2f16ef
+12-13 11:52:30.509  2165  2676 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[6d8d9ce8-5e97]>Handler" thread_id=66 ]
+12-13 11:52:30.510  2794  3148 I Finsky:background: [61] IQ: Notifying installation update. [Package:com.google.android.apps.accessibility.voiceaccess, isid:6rkxzwAeTemfOiFG5j98Zg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT256H46M4.044S, attempt=0
+12-13 11:52:30.516   596   770 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14

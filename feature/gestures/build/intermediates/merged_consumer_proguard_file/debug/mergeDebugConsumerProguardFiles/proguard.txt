@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.rotarylauncher.feature.gestures.GestureHostViewModel
+-keep,allowobfuscation,allowshrinking class com.rotarylauncher.feature.gestures.GestureHostViewModel

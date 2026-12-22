@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rotary Launcher</string>
+    <string name="settings_title">Rotary Launcher Settings</string>
+    <string name="accessibility_service_description">Optional service used only to expand the notification shade or lock the screen when you trigger a configured launcher gesture. No screen content is read or transmitted.</string>
+</resources>
